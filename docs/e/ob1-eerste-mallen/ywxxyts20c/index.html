@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<title>Top 10 mallen voor beginners</title>
+<style>
+@page { size: 210mm 297mm; margin: 0; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; background: #F4EFE4; color: #16191C; font-size: 11pt; }
+
+.cover {
+  page-break-after: always;
+  background: #14181C;
+  width: 210mm; height: 297mm;
+  display: flex; flex-direction: column;
+  justify-content: center; align-items: center; text-align: center;
+  padding: 30mm 25mm;
+}
+.cover-brand { font-size: 9pt; letter-spacing: .18em; text-transform: uppercase; color: #FFC21A; margin-bottom: 32pt; font-family: 'Courier New', monospace; }
+.cover-border { border: 2px solid #FFC21A; padding: 24pt 32pt; width: 100%; }
+.cover-num { font-size: 72pt; font-weight: 900; color: #FFC21A; line-height: 1; margin: 0 0 4pt; }
+.cover-title { font-size: 22pt; font-weight: 900; color: #fff; letter-spacing: .04em; text-transform: uppercase; line-height: 1.1; margin: 0 0 12pt; }
+.cover-sub { font-size: 12pt; color: #A8B2BA; font-style: italic; margin: 0 0 20pt; }
+.cover-divider { width: 60pt; height: 2px; background: #FFC21A; margin: 20pt auto; }
+.cover-desc { font-size: 10pt; color: #A8B2BA; line-height: 1.6; }
+
+.page { page-break-after: always; width: 210mm; min-height: 297mm; padding: 0; display: flex; flex-direction: column; }
+.page-last { page-break-after: avoid; }
+.page-header { background: #14181C; color: #FFC21A; padding: 8pt 14pt; display: flex; justify-content: space-between; align-items: center; flex-shrink: 0; }
+.page-header-title { font-size: 8pt; letter-spacing: .14em; text-transform: uppercase; font-family: 'Courier New', monospace; }
+.page-header-num { font-size: 8pt; font-family: 'Courier New', monospace; }
+.page-content { padding: 14pt 16pt; flex: 1; }
+.page-footer { text-align: center; font-size: 7.5pt; color: #7A838A; padding: 6pt 14pt 10pt; font-family: 'Courier New', monospace; border-top: 1px solid #E1D9C8; }
+
+h1 { font-size: 16pt; font-weight: 900; color: #14181C; margin: 0 0 14pt; }
+p { font-size: 10.5pt; line-height: 1.65; color: #333A42; margin: 0 0 8pt; }
+ul { margin: 0 0 10pt 0; padding-left: 18pt; }
+ul li { font-size: 10.5pt; line-height: 1.6; color: #333A42; margin-bottom: 4pt; }
+
+.jig-card { background: #fff; border: 1px solid #E1D9C8; border-radius: 8pt; padding: 12pt 14pt; margin: 8pt 0; display: flex; gap: 10pt; align-items: flex-start; }
+.jig-num { font-size: 26pt; font-weight: 900; color: #FFC21A; line-height: 1; min-width: 36pt; text-align: center; padding-top: 2pt; }
+.jig-body { flex: 1; }
+.jig-name { font-size: 13pt; font-weight: 700; color: #14181C; margin: 0 0 2pt; }
+.jig-en { font-size: 8.5pt; color: #7A838A; font-family: 'Courier New', monospace; margin: 0 0 6pt; }
+.jig-desc { font-size: 10pt; line-height: 1.6; color: #4A5259; margin: 0 0 5pt; }
+.jig-tags { display: flex; gap: 5pt; flex-wrap: wrap; }
+.tag { font-size: 7.5pt; padding: 2pt 6pt; border-radius: 3pt; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+.tag-easy { background: #D4F7E0; color: #0A6B2E; }
+.tag-mid { background: #FFF3CD; color: #8A6900; }
+.tag-time { background: #E8EFF5; color: #2C4A66; }
+.tag-mat { background: #F0E8FF; color: #5B2D8A; }
+
+.info-box { background: #fff; border: 1px solid #E1D9C8; border-left: 4px solid #FFC21A; border-radius: 6pt; padding: 10pt 14pt; margin: 12pt 0; }
+.info-box-title { font-size: 8.5pt; font-weight: 700; text-transform: uppercase; letter-spacing: .1em; color: #FFC21A; margin: 0 0 5pt; font-family: 'Courier New', monospace; }
+.info-box p { margin: 0; font-size: 10pt; }
+
+.closing { display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 50pt 30pt; flex: 1; }
+.closing-check { font-size: 48pt; margin-bottom: 16pt; }
+.closing-title { font-size: 20pt; font-weight: 900; color: #14181C; margin: 0 0 16pt; }
+.closing-p { font-size: 11pt; color: #4A5259; line-height: 1.65; max-width: 320pt; margin: 0 auto 10pt; }
+.closing-brand { margin-top: 28pt; font-size: 9pt; letter-spacing: .14em; text-transform: uppercase; color: #FFC21A; font-family: 'Courier New', monospace; }
+</style>
+</head>
+<body>
+
+<!-- COVER -->
+<div class="cover">
+  <div class="cover-brand">Meester Mallen · Gids voor beginners</div>
+  <div class="cover-border">
+    <div class="cover-num">10</div>
+    <div class="cover-title">Mallen voor<br>beginners</div>
+    <div class="cover-sub">Welke je als eerste maakt — en waarom</div>
+    <div class="cover-divider"></div>
+    <div class="cover-desc">Begin met mallen die meteen je nauwkeurigheid verbeteren.<br>Gerangschikt van het eenvoudigste tot het lastigere.</div>
+  </div>
+</div>
+
+<!-- PAGE 1: INLEIDING -->
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Top 10 mallen voor beginners</span>
+    <span class="page-header-num">1</span>
+  </div>
+  <div class="page-content">
+    <h1>Waarom beginnen met mallen?</h1>
+    <p>Elke houtbewerker maakt zijn eerste stukken zonder mallen — en elke houtbewerker heeft er spijt van dat hij er niet eerder mee is begonnen. Een mal is een eenmalige investering van 2–4 uur die je daarna tijd bespaart en de nauwkeurigheid van elk volgend project verhoogt.</p>
+    <p>Deze lijst is gerangschikt van het eenvoudigste tot het lastigere. Mallen 1–3 maak je in één middag, 4–7 in een weekend, 8–10 zijn wat complexer, maar nog steeds haalbaar voor een beginner.</p>
+    <div class="info-box">
+      <div class="info-box-title">Wat je nodig hebt voordat je begint</div>
+      <p>Genoeg is: een handcirkelzaag of tafelcirkelzaag, boormachine, schroevendraaier, rolmaat en een combinatiewinkelhaak. Geen exotisch gereedschap.</p>
+    </div>
+    <div class="info-box">
+      <div class="info-box-title">Hoe lees je de malkaarten</div>
+      <p>Elke kaart heeft: naam, Engels equivalent, beschrijving, moeilijkheidsgraad (<span style="background:#D4F7E0;padding:1pt 5pt;border-radius:3pt;font-size:9pt;font-weight:700;color:#0A6B2E;">MAKKELIJK</span> / <span style="background:#FFF3CD;padding:1pt 5pt;border-radius:3pt;font-size:9pt;font-weight:700;color:#8A6900;">GEMIDDELD</span>), geschatte tijd en materiaal.</p>
+    </div>
+  </div>
+  <div class="page-footer">Meester Mallen · Top 10 mallen voor beginners</div>
+</div>
+
+<!-- PAGE 2: #1–3 -->
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Top 10 mallen · Mallen 1–3</span>
+    <span class="page-header-num">2</span>
+  </div>
+  <div class="page-content">
+    <div class="jig-card">
+      <div class="jig-num">1</div>
+      <div class="jig-body">
+        <div class="jig-name">Geleidingsrail voor cirkelzaag</div>
+        <div class="jig-en">Circular saw guide / track</div>
+        <p class="jig-desc">Een rechte strook multiplex, vastgeschroefd op een basis. Leidt het zaagblad precies langs de lijn. Het einde van onnauwkeurige zaagsneden "uit de losse hand". Mal nummer één.</p>
+        <div class="jig-tags">
+          <span class="tag tag-easy">Makkelijk</span>
+          <span class="tag tag-time">1–2 uur</span>
+          <span class="tag tag-mat">Multiplex 12 mm</span>
+        </div>
+      </div>
+    </div>
+    <div class="jig-card">
+      <div class="jig-num">2</div>
+      <div class="jig-body">
+        <div class="jig-name">Lengteaanslag (stop block)</div>
+        <div class="jig-en">Stop block / length stop</div>
+        <p class="jig-desc">Een houten blok met een schroef, dat je op de geleidingsrail of werkbank vastklemt. Stopt elk stuk op dezelfde lengte zonder opnieuw te meten. Bespaart tientallen minuten bij elk project.</p>
+        <div class="jig-tags">
+          <span class="tag tag-easy">Makkelijk</span>
+          <span class="tag tag-time">30 minuten</span>
+          <span class="tag tag-mat">Beuken of grenen</span>
+        </div>
+      </div>
+    </div>
+    <div class="jig-card">
+      <div class="jig-num">3</div>
+      <div class="jig-body">
+        <div class="jig-name">Boorblok (deuvelmal)</div>
+        <div class="jig-en">Doweling jig</div>
+        <p class="jig-desc">Een blok met geboorde gaten voor het nauwkeurig plaatsen van deuvels. Zonder dit blok raak je nooit twee gaten precies tegenover elkaar. Met dit blok kost het seconden.</p>
+        <div class="jig-tags">
+          <span class="tag tag-easy">Makkelijk</span>
+          <span class="tag tag-time">1–2 uur</span>
+          <span class="tag tag-mat">Beuken of haagbeuk</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="page-footer">Meester Mallen · Top 10 mallen voor beginners</div>
+</div>
+
+<!-- PAGE 3: #4–6 -->
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Top 10 mallen · Mallen 4–6</span>
+    <span class="page-header-num">3</span>
+  </div>
+  <div class="page-content">
+    <div class="jig-card">
+      <div class="jig-num">4</div>
+      <div class="jig-body">
+        <div class="jig-name">Hoekklemmal (corner clamp jig)</div>
+        <div class="jig-en">Corner clamping jig</div>
+        <p class="jig-desc">Houdt twee stukken onder 90° vast zonder derde hand of wiggen. Onmisbaar bij het lijmen van kaders, laden en meubels. Eenvoudig, snel, effectief.</p>
+        <div class="jig-tags">
+          <span class="tag tag-easy">Makkelijk</span>
+          <span class="tag tag-time">1 uur</span>
+          <span class="tag tag-mat">Multiplex 15 mm</span>
+        </div>
+      </div>
+    </div>
+    <div class="jig-card">
+      <div class="jig-num">5</div>
+      <div class="jig-body">
+        <div class="jig-name">Kapslede (crosscut sled)</div>
+        <div class="jig-en">Crosscut sled</div>
+        <p class="jig-desc">Een slede op de tafelzaag die de plaat haaks op het zaagblad geleidt. De belangrijkste mal voor iedereen met een tafelzaag. Nauwkeurigheid tot op tienden van een millimeter.</p>
+        <div class="jig-tags">
+          <span class="tag tag-mid">Gemiddeld</span>
+          <span class="tag tag-time">3–5 uur</span>
+          <span class="tag tag-mat">Multiplex 12+18 mm</span>
+        </div>
+      </div>
+    </div>
+    <div class="jig-card">
+      <div class="jig-num">6</div>
+      <div class="jig-body">
+        <div class="jig-name">Geleideblok voor beitel</div>
+        <div class="jig-en">Chisel guide block</div>
+        <p class="jig-desc">Een houten sjabloon dat de beitel haaks op het oppervlak of onder een ingestelde hoek houdt. Perfect voor beginners — de beitel kan niet "wegglijden".</p>
+        <div class="jig-tags">
+          <span class="tag tag-easy">Makkelijk</span>
+          <span class="tag tag-time">45 minuten</span>
+          <span class="tag tag-mat">Beuken</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="page-footer">Meester Mallen · Top 10 mallen voor beginners</div>
+</div>
+
+<!-- PAGE 4: #7–10 -->
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Top 10 mallen · Mallen 7–10</span>
+    <span class="page-header-num">4</span>
+  </div>
+  <div class="page-content">
+    <div class="jig-card">
+      <div class="jig-num">7</div>
+      <div class="jig-body">
+        <div class="jig-name">Kegelsnijmal (taper jig)</div>
+        <div class="jig-en">Taper jig</div>
+        <p class="jig-desc">Een verstelbare mal die de plaat onder een hoek over de tafelzaag leidt. Voor tafelpoten, standaards, wiggen. Zonder mal moet je elk stuk opnieuw opmeten en inklemmen.</p>
+        <div class="jig-tags">
+          <span class="tag tag-mid">Gemiddeld</span>
+          <span class="tag tag-time">2–3 uur</span>
+          <span class="tag tag-mat">Multiplex + schroef</span>
+        </div>
+      </div>
+    </div>
+    <div class="jig-card">
+      <div class="jig-num">8</div>
+      <div class="jig-body">
+        <div class="jig-name">Eenvoudige frezentafel</div>
+        <div class="jig-en">Basic router table</div>
+        <p class="jig-desc">Een MDF-plaat met een opening voor de bovenfrees, bevestigd aan een tafel. Maakt van de handfrees een tafelfrees — het werk wordt veiliger en nauwkeuriger. Een grote sprong in de mogelijkheden van je werkplaats.</p>
+        <div class="jig-tags">
+          <span class="tag tag-mid">Gemiddeld</span>
+          <span class="tag tag-time">4–6 uur</span>
+          <span class="tag tag-mat">MDF 19 mm + metalen aanslag</span>
+        </div>
+      </div>
+    </div>
+    <div class="jig-card">
+      <div class="jig-num">9</div>
+      <div class="jig-body">
+        <div class="jig-name">Mal voor cirkels en bogen</div>
+        <div class="jig-en">Circle jig / trammel</div>
+        <p class="jig-desc">Een arm met een draaipunt voor de bovenfrees of decoupeerzaag. Freest of zaagt perfecte cirkels vanaf 10 cm. Eenvoudig, maar het opent heel wat ontwerpmogelijkheden.</p>
+        <div class="jig-tags">
+          <span class="tag tag-easy">Makkelijk</span>
+          <span class="tag tag-time">1 uur</span>
+          <span class="tag tag-mat">Multiplex 9 mm</span>
+        </div>
+      </div>
+    </div>
+    <div class="jig-card">
+      <div class="jig-num">10</div>
+      <div class="jig-body">
+        <div class="jig-name">Vlakfreesmal (sled)</div>
+        <div class="jig-en">Router sled (flattening sled)</div>
+        <p class="jig-desc">Een frame met bovenfrees die over een ongelijke plaat glijdt en die op de millimeter vlak maakt. Zonder industriële vlakbank de enige manier om grote platen vlak te krijgen.</p>
+        <div class="jig-tags">
+          <span class="tag tag-mid">Gemiddeld</span>
+          <span class="tag tag-time">4–8 uur</span>
+          <span class="tag tag-mat">Multiplex + aluminium profiel</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="page-footer">Meester Mallen · Top 10 mallen voor beginners</div>
+</div>
+
+<!-- PAGE 5: AANBEVOLEN AANPAK -->
+<div class="page page-last">
+  <div class="page-header">
+    <span class="page-header-title">Top 10 mallen · Aanbevolen aanpak</span>
+    <span class="page-header-num">5</span>
+  </div>
+  <div class="page-content closing" style="padding: 20pt 20pt;">
+    <div class="closing-check">🛠</div>
+    <div class="closing-title">Waar begin je?</div>
+    <p class="closing-p">Heb je alleen een cirkelzaag: begin met <strong>#1 (geleidingsrail)</strong> en <strong>#2 (lengteaanslag)</strong>. In één middag heb je nauwkeurige zaagsneden op lengte.</p>
+    <p class="closing-p">Heb je een tafelzaag: voeg als eerste <strong>#5 (kapslede)</strong> toe. Het is de belangrijkste mal die er is.</p>
+    <p class="closing-p">Heb je een bovenfrees: <strong>#8 (frezentafel)</strong> heeft voor veel mensen de werkplaats veranderd — van "frustrerend speeltje" tot gereedschap.</p>
+    <div class="info-box" style="text-align:left; margin: 16pt 0;">
+      <div class="info-box-title">Plannen in Meester Mallen</div>
+      <p>Alle 10 mallen uit deze lijst vind je in het pakket van 80 plannen, met exacte maten, zaaglijsten en foto's van elke stap. Gewoon uitprinten en bouwen.</p>
+    </div>
+    <div class="closing-brand">Meester Mallen · 80 Plannen voor Werkplaatsmallen</div>
+  </div>
+  <div class="page-footer">Meester Mallen · Top 10 mallen voor beginners</div>
+</div>
+
+</body>
+</html>

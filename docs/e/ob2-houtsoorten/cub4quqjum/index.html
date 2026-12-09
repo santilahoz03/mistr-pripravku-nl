@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<title>Gids houtsoorten — Praktisch overzicht voor de thuiswerkplaats</title>
+<style>
+@page { size: 210mm 297mm; margin: 0; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; background: #F4EFE4; color: #16191C; font-size: 11pt; }
+
+/* ---- COVER ---- */
+.cover {
+  page-break-after: always;
+  background: #14181C;
+  width: 210mm;
+  height: 297mm;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 30mm 25mm;
+}
+.cover-brand { font-size: 9pt; letter-spacing: .18em; text-transform: uppercase; color: #FFC21A; margin-bottom: 32pt; font-family: 'Courier New', monospace; }
+.cover-border { border: 2px solid #FFC21A; padding: 24pt 32pt; width: 100%; }
+.cover-title { font-size: 28pt; font-weight: 900; color: #FFC21A; letter-spacing: .05em; text-transform: uppercase; line-height: 1.1; margin: 0 0 12pt; }
+.cover-sub { font-size: 13pt; color: #A8B2BA; font-style: italic; margin: 0 0 20pt; }
+.cover-divider { width: 60pt; height: 2px; background: #FFC21A; margin: 20pt auto; }
+.cover-desc { font-size: 10pt; color: #A8B2BA; line-height: 1.6; }
+
+/* ---- PAGES ---- */
+.page {
+  page-break-after: always;
+  width: 210mm;
+  min-height: 297mm;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+.page-last { page-break-after: avoid; }
+.page-header {
+  background: #14181C;
+  color: #FFC21A;
+  padding: 8pt 14pt;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-shrink: 0;
+}
+.page-header-title { font-size: 8pt; letter-spacing: .14em; text-transform: uppercase; font-family: 'Courier New', monospace; }
+.page-header-num { font-size: 8pt; font-family: 'Courier New', monospace; }
+.page-content { padding: 14pt 16pt; flex: 1; }
+.page-footer { text-align: center; font-size: 7.5pt; color: #7A838A; padding: 6pt 14pt 10pt; font-family: 'Courier New', monospace; border-top: 1px solid #E1D9C8; }
+
+/* ---- TYPOGRAPHY ---- */
+h1 { font-size: 16pt; font-weight: 900; color: #14181C; margin: 0 0 14pt; }
+h2 { font-size: 13pt; font-weight: 700; color: #14181C; margin: 14pt 0 8pt; border-left: 4px solid #FFC21A; padding-left: 8pt; }
+h3 { font-size: 11pt; font-weight: 700; color: #5B9BFF; margin: 10pt 0 5pt; }
+p { font-size: 10.5pt; line-height: 1.65; color: #333A42; margin: 0 0 8pt; }
+ul { margin: 0 0 10pt 0; padding-left: 18pt; }
+ul li { font-size: 10.5pt; line-height: 1.6; color: #333A42; margin-bottom: 4pt; }
+
+/* ---- INFO BOX ---- */
+.info-box { background: #fff; border: 1px solid #E1D9C8; border-left: 4px solid #FFC21A; border-radius: 6pt; padding: 10pt 14pt; margin: 12pt 0; }
+.info-box-title { font-size: 8.5pt; font-weight: 700; text-transform: uppercase; letter-spacing: .1em; color: #FFC21A; margin: 0 0 5pt; font-family: 'Courier New', monospace; }
+.info-box p { margin: 0; font-size: 10pt; }
+
+.tip-box { background: #EBF4FF; border: 1px solid #BDD8F5; border-left: 4px solid #5B9BFF; border-radius: 6pt; padding: 10pt 14pt; margin: 12pt 0; }
+.tip-box-title { font-size: 8.5pt; font-weight: 700; text-transform: uppercase; letter-spacing: .1em; color: #5B9BFF; margin: 0 0 5pt; font-family: 'Courier New', monospace; }
+
+/* ---- WOOD CARD ---- */
+.wood-card { background: #fff; border: 1px solid #E1D9C8; border-radius: 8pt; padding: 12pt 14pt; margin: 10pt 0; }
+.wood-name { font-size: 13pt; font-weight: 900; color: #14181C; margin: 0 0 2pt; }
+.wood-latin { font-size: 9pt; color: #7A838A; font-style: italic; margin: 0 0 8pt; font-family: 'Courier New', monospace; }
+.wood-badges { display: flex; gap: 6pt; flex-wrap: wrap; margin-bottom: 8pt; }
+.badge { font-size: 8pt; font-weight: 700; padding: 3pt 7pt; border-radius: 4pt; letter-spacing: .06em; text-transform: uppercase; }
+.badge-hard { background: #14181C; color: #FFC21A; }
+.badge-soft { background: #E8EFF5; color: #4A5259; }
+.badge-medium { background: #FFF3CD; color: #8A6900; }
+.badge-price-low { background: #D4F7E0; color: #0A6B2E; }
+.badge-price-mid { background: #FFF3CD; color: #8A6900; }
+.badge-price-high { background: #FDECEA; color: #9B2020; }
+.wood-desc { font-size: 10pt; line-height: 1.6; color: #4A5259; margin: 0 0 8pt; }
+.wood-props { display: grid; grid-template-columns: 1fr 1fr; gap: 4pt 12pt; }
+.wood-prop { font-size: 9.5pt; color: #4A5259; }
+.wood-prop strong { color: #14181C; }
+
+/* ---- RATING BAR ---- */
+.rating-row { display: flex; align-items: center; gap: 6pt; margin: 3pt 0; }
+.rating-label { font-size: 8.5pt; color: #7A838A; width: 80pt; flex-shrink: 0; }
+.rating-bar { flex: 1; height: 7pt; background: #E1D9C8; border-radius: 4pt; overflow: hidden; }
+.rating-fill { height: 100%; border-radius: 4pt; background: #FFC21A; }
+.rating-fill.blue { background: #5B9BFF; }
+.rating-fill.green { background: #4CAF7D; }
+.rating-fill.red { background: #E05252; }
+.rating-num { font-size: 8.5pt; color: #7A838A; width: 20pt; text-align: right; flex-shrink: 0; }
+
+/* ---- TABLE ---- */
+.cmp-table { width: 100%; border-collapse: collapse; margin: 10pt 0; font-size: 9.5pt; }
+.cmp-table thead tr { background: #1B2126; }
+.cmp-table thead th { color: #FFC21A; padding: 7pt 8pt; text-align: left; font-size: 8pt; letter-spacing: .1em; text-transform: uppercase; font-family: 'Courier New', monospace; border-bottom: 2px solid #FFC21A; }
+.cmp-table tbody tr:nth-child(odd) { background: #F4EFE4; }
+.cmp-table tbody tr:nth-child(even) { background: #fff; }
+.cmp-table tbody td { padding: 7pt 8pt; border-bottom: 1px solid #E1D9C8; vertical-align: middle; }
+.cmp-table tbody td:first-child { font-weight: 700; }
+
+/* ---- CLOSING ---- */
+.closing { display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 50pt 30pt; flex: 1; }
+.closing-check { font-size: 48pt; margin-bottom: 16pt; }
+.closing-title { font-size: 20pt; font-weight: 900; color: #14181C; margin: 0 0 16pt; }
+.closing-p { font-size: 11pt; color: #4A5259; line-height: 1.65; max-width: 320pt; margin: 0 auto 10pt; }
+.closing-brand { margin-top: 28pt; font-size: 9pt; letter-spacing: .14em; text-transform: uppercase; color: #FFC21A; font-family: 'Courier New', monospace; }
+
+.section-label { font-size: 7.5pt; letter-spacing: .12em; text-transform: uppercase; color: #5B9BFF; font-family: 'Courier New', monospace; font-weight: 700; margin: 0 0 8pt; border-bottom: 1px solid #E1D9C8; padding-bottom: 4pt; }
+</style>
+</head>
+<body>
+
+<!-- ============ COVER ============ -->
+<div class="cover">
+  <div class="cover-brand">Meester Mallen · Naslagwerk</div>
+  <div class="cover-border">
+    <div class="cover-title">Gids<br>houtsoorten</div>
+    <div class="cover-sub">Praktisch overzicht voor de thuiswerkplaats</div>
+    <div class="cover-divider"></div>
+    <div class="cover-desc">Welk hout koop je en waarvoor? Hardheid, prijs, bewerkbaarheid<br>en meest voorkomende toepassingen — alles op één plek.</div>
+  </div>
+</div>
+
+<!-- ============ PAGE 1: INLEIDING ============ -->
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Gids houtsoorten</span>
+    <span class="page-header-num">1</span>
+  </div>
+  <div class="page-content">
+    <h1>Zo lees je deze gids</h1>
+    <p>Elk hout heeft andere eigenschappen — hardheid, nerf, prijs, bewerkbaarheid. Verkeerd kiezen betekent: stomp gereedschap, uitgesplinterde randen of een product dat na een jaar kromtrekt. Goed kiezen is het halve werk.</p>
+    <p>Deze gids is in twee delen verdeeld:</p>
+    <ul>
+      <li><strong>Loofhout</strong> (hardhout) — eik, beuk, es, walnoot, kers, haagbeuk. Duurzaam, mooi, duurder.</li>
+      <li><strong>Naaldhout</strong> (zachthout) — grenen, vuren, spar, lariks. Goedkoper, lichter, sneller te bewerken.</li>
+    </ul>
+    <p>Aan het eind vind je een vergelijkingstabel en tips over waar je hout in Nederland koopt.</p>
+    <div class="info-box">
+      <div class="info-box-title">Hoe wordt hardheid beoordeeld?</div>
+      <p>We gebruiken de Janka-hardheidsschaal (Janka hardness test). Het resultaat is in lbf (pond-kracht). Hoe hoger het getal, hoe moeilijker het is om een spijker in het hout te slaan of het te bekrassen. Voor de thuiswerkplaats is vooral de categorie belangrijk: zacht / middelhard / hard.</p>
+    </div>
+    <div class="info-box">
+      <div class="info-box-title">Vochtigheidsschaal van hout</div>
+      <p><strong>Vers:</strong> &gt;30 % vocht — NIET KOPEN voor timmerwerk, krimpt en scheurt.<br>
+      <strong>Luchtdroog:</strong> 15–20 % — standaard bij de zagerij; laat acclimatiseren in een verwarmde ruimte.<br>
+      <strong>Kunstmatig gedroogd:</strong> 8–12 % — ideaal voor meubels en nauwkeuriger werk.<br>
+      <strong>Stookdroog:</strong> &lt;20 % — niet gebruiken voor de werkplaats.</p>
+    </div>
+  </div>
+  <div class="page-footer">Meester Mallen · Gids houtsoorten</div>
+</div>
+
+<!-- ============ PAGE 2: EIK, BEUK ============ -->
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Gids houtsoorten · Loofhout</span>
+    <span class="page-header-num">2</span>
+  </div>
+  <div class="page-content">
+    <div class="section-label">Loofhout — hardhout</div>
+    <div class="wood-card">
+      <div class="wood-name">Zomereik / wintereik</div>
+      <div class="wood-latin">Quercus robur / Quercus petraea</div>
+      <div class="wood-badges">
+        <span class="badge badge-hard">Hard</span>
+        <span class="badge badge-price-mid">Middenprijs</span>
+      </div>
+      <p class="wood-desc">Het meest gebruikte hardhout in Europa. Opvallende tekening, duurzaam, bestand tegen water en insecten. Meubels, vloeren, mallen voor zware belasting.</p>
+      <div class="rating-row"><span class="rating-label">Hardheid</span><div class="rating-bar"><div class="rating-fill" style="width:78%"></div></div><span class="rating-num">1290</span></div>
+      <div class="rating-row"><span class="rating-label">Bewerk.</span><div class="rating-bar"><div class="rating-fill blue" style="width:60%"></div></div><span class="rating-num">★★★</span></div>
+      <div class="rating-row"><span class="rating-label">Duurzaamheid</span><div class="rating-bar"><div class="rating-fill green" style="width:90%"></div></div><span class="rating-num">★★★★★</span></div>
+      <div class="wood-props">
+        <div class="wood-prop"><strong>Dichtheid:</strong> 700 kg/m³</div>
+        <div class="wood-prop"><strong>Vocht:</strong> kunstmatig gedroogd</div>
+        <div class="wood-prop"><strong>Afwerking:</strong> olie, lak, was</div>
+        <div class="wood-prop"><strong>Prijs/m³:</strong> € 500–750</div>
+      </div>
+    </div>
+    <div class="tip-box">
+      <div class="tip-box-title">Praktische tip</div>
+      <p>Eik wordt zwart in reactie met water en ijzer — gebruik geen onbeschermde stalen schroeven, anders krijg je zwarte vlekken. Gebruik liever roestvrijstalen of verzinkte bevestigingsmaterialen.</p>
+    </div>
+    <div class="wood-card">
+      <div class="wood-name">Beuk</div>
+      <div class="wood-latin">Fagus sylvatica</div>
+      <div class="wood-badges">
+        <span class="badge badge-hard">Hard</span>
+        <span class="badge badge-price-low">Lage prijs</span>
+      </div>
+      <p class="wood-desc">Het best verkrijgbare hardhout. Homogene nerf, goed te bewerken, neemt lak en beits goed op. Meubels, mallen, speelgoed.</p>
+      <div class="rating-row"><span class="rating-label">Hardheid</span><div class="rating-bar"><div class="rating-fill" style="width:72%"></div></div><span class="rating-num">1300</span></div>
+      <div class="rating-row"><span class="rating-label">Bewerk.</span><div class="rating-bar"><div class="rating-fill blue" style="width:80%"></div></div><span class="rating-num">★★★★</span></div>
+      <div class="rating-row"><span class="rating-label">Duurzaamheid</span><div class="rating-bar"><div class="rating-fill green" style="width:50%"></div></div><span class="rating-num">★★★</span></div>
+      <div class="wood-props">
+        <div class="wood-prop"><strong>Dichtheid:</strong> 720 kg/m³</div>
+        <div class="wood-prop"><strong>Vocht:</strong> kunstmatig gedroogd</div>
+        <div class="wood-prop"><strong>Afwerking:</strong> lak, olie, beits</div>
+        <div class="wood-prop"><strong>Prijs/m³:</strong> € 290–500</div>
+      </div>
+    </div>
+  </div>
+  <div class="page-footer">Meester Mallen · Gids houtsoorten</div>
+</div>
+
+<!-- ============ PAGE 3: ES, WALNOOT ============ -->
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Gids houtsoorten · Loofhout</span>
+    <span class="page-header-num">3</span>
+  </div>
+  <div class="page-content">
+    <div class="wood-card">
+      <div class="wood-name">Gewone es</div>
+      <div class="wood-latin">Fraxinus excelsior</div>
+      <div class="wood-badges">
+        <span class="badge badge-hard">Hard</span>
+        <span class="badge badge-price-mid">Middenprijs</span>
+      </div>
+      <p class="wood-desc">Veerkrachtig en taai. Typische lichte kleur met een opvallende nerf. Ideaal voor gereedschap, stelen, sportartikelen, mallen voor schokken en trillingen.</p>
+      <div class="rating-row"><span class="rating-label">Hardheid</span><div class="rating-bar"><div class="rating-fill" style="width:80%"></div></div><span class="rating-num">1320</span></div>
+      <div class="rating-row"><span class="rating-label">Veerkracht</span><div class="rating-bar"><div class="rating-fill blue" style="width:95%"></div></div><span class="rating-num">★★★★★</span></div>
+      <div class="rating-row"><span class="rating-label">Duurzaamheid</span><div class="rating-bar"><div class="rating-fill green" style="width:60%"></div></div><span class="rating-num">★★★</span></div>
+      <div class="wood-props">
+        <div class="wood-prop"><strong>Dichtheid:</strong> 680 kg/m³</div>
+        <div class="wood-prop"><strong>Afwerking:</strong> olie, lak</div>
+        <div class="wood-prop"><strong>Prijs/m³:</strong> € 410–620</div>
+        <div class="wood-prop"><strong>Let op:</strong> gevoelig voor vocht</div>
+      </div>
+    </div>
+    <div class="wood-card">
+      <div class="wood-name">Europese walnoot</div>
+      <div class="wood-latin">Juglans regia</div>
+      <div class="wood-badges">
+        <span class="badge badge-hard">Hard</span>
+        <span class="badge badge-price-high">Duur</span>
+      </div>
+      <p class="wood-desc">Donkerbruin hout met een elegante tekening. Symbool van de premium meubelmaker. Prachtige resultaten, maar vraagt geduld bij het bewerken. Luxe meubels, decoratie.</p>
+      <div class="rating-row"><span class="rating-label">Hardheid</span><div class="rating-bar"><div class="rating-fill" style="width:65%"></div></div><span class="rating-num">1010</span></div>
+      <div class="rating-row"><span class="rating-label">Bewerk.</span><div class="rating-bar"><div class="rating-fill blue" style="width:70%"></div></div><span class="rating-num">★★★★</span></div>
+      <div class="rating-row"><span class="rating-label">Esthetiek</span><div class="rating-bar"><div class="rating-fill green" style="width:98%"></div></div><span class="rating-num">★★★★★</span></div>
+      <div class="wood-props">
+        <div class="wood-prop"><strong>Dichtheid:</strong> 640 kg/m³</div>
+        <div class="wood-prop"><strong>Afwerking:</strong> olie, wassen</div>
+        <div class="wood-prop"><strong>Prijs/m³:</strong> € 820–1850</div>
+        <div class="wood-prop"><strong>Tip:</strong> mooi ook zonder afwerking</div>
+      </div>
+    </div>
+    <div class="tip-box">
+      <div class="tip-box-title">Waar koop je walnoot goedkoper?</div>
+      <p>Zoek bij lokale zagerijen of in advertenties — hoveniers en boomkwekers rooien soms notenbomen en verkopen het hout voor een fractie van de groothandelsprijs. Het kost tijd, maar je bespaart 60–70 %.</p>
+    </div>
+  </div>
+  <div class="page-footer">Meester Mallen · Gids houtsoorten</div>
+</div>
+
+<!-- ============ PAGE 4: KERS, HAAGBEUK ============ -->
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Gids houtsoorten · Loofhout</span>
+    <span class="page-header-num">4</span>
+  </div>
+  <div class="page-content">
+    <div class="wood-card">
+      <div class="wood-name">Zoete kers</div>
+      <div class="wood-latin">Prunus avium</div>
+      <div class="wood-badges">
+        <span class="badge badge-medium">Middelhard</span>
+        <span class="badge badge-price-mid">Middenprijs</span>
+      </div>
+      <p class="wood-desc">Roodbruine kleur die na verloop van tijd dieper wordt. Prettig te bewerken, minimaal uitsplinteren. Geliefd voor keukenartikelen, kleine voorwerpen, siermeubelonderdelen.</p>
+      <div class="rating-row"><span class="rating-label">Hardheid</span><div class="rating-bar"><div class="rating-fill" style="width:58%"></div></div><span class="rating-num">950</span></div>
+      <div class="rating-row"><span class="rating-label">Bewerk.</span><div class="rating-bar"><div class="rating-fill blue" style="width:85%"></div></div><span class="rating-num">★★★★</span></div>
+      <div class="rating-row"><span class="rating-label">Esthetiek</span><div class="rating-bar"><div class="rating-fill green" style="width:88%"></div></div><span class="rating-num">★★★★</span></div>
+      <div class="wood-props">
+        <div class="wood-prop"><strong>Dichtheid:</strong> 580 kg/m³</div>
+        <div class="wood-prop"><strong>Afwerking:</strong> olie, wassen</div>
+        <div class="wood-prop"><strong>Prijs/m³:</strong> € 500–820</div>
+        <div class="wood-prop"><strong>Geschikt:</strong> draaien</div>
+      </div>
+    </div>
+    <div class="wood-card">
+      <div class="wood-name">Haagbeuk</div>
+      <div class="wood-latin">Carpinus betulus</div>
+      <div class="wood-badges">
+        <span class="badge badge-hard">Zeer hard</span>
+        <span class="badge badge-price-low">Lage prijs</span>
+      </div>
+      <p class="wood-desc">Het hardste inheemse hout. Witte tot grijzige kleur, uitzonderlijke slijtvastheid. Voor mallen en geleiders die het zwaarst worden belast — sleden, glijvlakken, geleiders.</p>
+      <div class="rating-row"><span class="rating-label">Hardheid</span><div class="rating-bar"><div class="rating-fill" style="width:95%"></div></div><span class="rating-num">1680</span></div>
+      <div class="rating-row"><span class="rating-label">Bewerk.</span><div class="rating-bar"><div class="rating-fill blue" style="width:40%"></div></div><span class="rating-num">★★</span></div>
+      <div class="rating-row"><span class="rating-label">Duurzaamheid</span><div class="rating-bar"><div class="rating-fill green" style="width:92%"></div></div><span class="rating-num">★★★★★</span></div>
+      <div class="wood-props">
+        <div class="wood-prop"><strong>Dichtheid:</strong> 790 kg/m³</div>
+        <div class="wood-prop"><strong>Afwerking:</strong> olie, coating</div>
+        <div class="wood-prop"><strong>Prijs/m³:</strong> € 250–370</div>
+        <div class="wood-prop"><strong>Tip:</strong> maakt gereedschap snel bot</div>
+      </div>
+    </div>
+    <div class="info-box">
+      <div class="info-box-title">Haagbeuk voor mallen</div>
+      <p>In de plannen van Meester Mallen wordt haagbeuk aanbevolen voor glijvlakken van slede en geleidingsrails. Het is goedkoop en als je het hout met bijenwas insmeert, glijdt het als over ijs.</p>
+    </div>
+  </div>
+  <div class="page-footer">Meester Mallen · Gids houtsoorten</div>
+</div>
+
+<!-- ============ PAGE 5: NAALDHOUT ============ -->
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Gids houtsoorten · Naaldhout</span>
+    <span class="page-header-num">5</span>
+  </div>
+  <div class="page-content">
+    <div class="section-label">Naaldhout — zachthout</div>
+    <div class="wood-card">
+      <div class="wood-name">Grove den</div>
+      <div class="wood-latin">Pinus sylvestris</div>
+      <div class="wood-badges">
+        <span class="badge badge-soft">Zacht</span>
+        <span class="badge badge-price-low">Goedkoop</span>
+      </div>
+      <p class="wood-desc">Het best verkrijgbare zaaghout in elke bouwmarkt. Lichtgeel met harskanalen. Snel te bewerken, maar krast gemakkelijk. Mallen, bekisting, testonderdelen.</p>
+      <div class="rating-row"><span class="rating-label">Hardheid</span><div class="rating-bar"><div class="rating-fill" style="width:28%"></div></div><span class="rating-num">870</span></div>
+      <div class="rating-row"><span class="rating-label">Bewerk.</span><div class="rating-bar"><div class="rating-fill blue" style="width:95%"></div></div><span class="rating-num">★★★★★</span></div>
+      <div class="rating-row"><span class="rating-label">Prijs</span><div class="rating-bar"><div class="rating-fill green" style="width:98%"></div></div><span class="rating-num">★★★★★</span></div>
+      <div class="wood-props">
+        <div class="wood-prop"><strong>Dichtheid:</strong> 530 kg/m³</div>
+        <div class="wood-prop"><strong>Afwerking:</strong> lazuur, verf</div>
+        <div class="wood-prop"><strong>Prijs/m³:</strong> € 100–200</div>
+        <div class="wood-prop"><strong>Let op:</strong> kwasten, hars</div>
+      </div>
+    </div>
+    <div class="wood-card">
+      <div class="wood-name">Vuren (fijnspar)</div>
+      <div class="wood-latin">Picea abies</div>
+      <div class="wood-badges">
+        <span class="badge badge-soft">Zacht</span>
+        <span class="badge badge-price-low">Goedkoop</span>
+      </div>
+      <p class="wood-desc">Fijn wit hout, rechte nerf, weinig hars. Standaard voor de bouw. Voor de werkplaats: binnenonderdelen van mallen, vormen, tijdelijke onderdelen. Neemt lak niet zo mooi op als loofhout.</p>
+      <div class="rating-row"><span class="rating-label">Hardheid</span><div class="rating-bar"><div class="rating-fill" style="width:22%"></div></div><span class="rating-num">480</span></div>
+      <div class="rating-row"><span class="rating-label">Bewerk.</span><div class="rating-bar"><div class="rating-fill blue" style="width:95%"></div></div><span class="rating-num">★★★★★</span></div>
+      <div class="rating-row"><span class="rating-label">Prijs</span><div class="rating-bar"><div class="rating-fill green" style="width:98%"></div></div><span class="rating-num">★★★★★</span></div>
+      <div class="wood-props">
+        <div class="wood-prop"><strong>Dichtheid:</strong> 470 kg/m³</div>
+        <div class="wood-prop"><strong>Afwerking:</strong> verf, lazuur</div>
+        <div class="wood-prop"><strong>Prijs/m³:</strong> € 80–180</div>
+        <div class="wood-prop"><strong>Geschikt:</strong> timmeren, schaven</div>
+      </div>
+    </div>
+  </div>
+  <div class="page-footer">Meester Mallen · Gids houtsoorten</div>
+</div>
+
+<!-- ============ PAGE 6: LARIKS, MULTIPLEX ============ -->
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Gids houtsoorten · Naaldhout en platen</span>
+    <span class="page-header-num">6</span>
+  </div>
+  <div class="page-content">
+    <div class="wood-card">
+      <div class="wood-name">Europese lariks</div>
+      <div class="wood-latin">Larix decidua</div>
+      <div class="wood-badges">
+        <span class="badge badge-medium">Middelhard</span>
+        <span class="badge badge-price-mid">Middenprijs</span>
+      </div>
+      <p class="wood-desc">Het meest vochtbestendige naaldhout. Roodoranje kleur, dichte nerf. Geschikt ook voor buitenonderdelen van mallen, terrassen, ramen. Harder dan grenen, maar nog steeds goed te bewerken.</p>
+      <div class="rating-row"><span class="rating-label">Hardheid</span><div class="rating-bar"><div class="rating-fill" style="width:46%"></div></div><span class="rating-num">830</span></div>
+      <div class="rating-row"><span class="rating-label">Vocht</span><div class="rating-bar"><div class="rating-fill green" style="width:88%"></div></div><span class="rating-num">★★★★★</span></div>
+      <div class="wood-props">
+        <div class="wood-prop"><strong>Dichtheid:</strong> 580 kg/m³</div>
+        <div class="wood-prop"><strong>Prijs/m³:</strong> € 200–370</div>
+      </div>
+    </div>
+    <div class="section-label" style="margin-top:14pt;">Plaatmaterialen</div>
+    <div class="wood-card">
+      <div class="wood-name">Multiplex (Plywood)</div>
+      <div class="wood-badges">
+        <span class="badge badge-medium">Stabiel</span>
+        <span class="badge badge-price-low">Goedkoop</span>
+      </div>
+      <p class="wood-desc">Kruiselings verlijmde fineren. Maatvast, scheurt niet, kan beter tegen vocht dan massief hout. Basismateriaal voor mallen — sleden, tafels, sjablonen.</p>
+      <div class="wood-props">
+        <div class="wood-prop"><strong>Diktes:</strong> 4, 6, 9, 12, 18, 24 mm</div>
+        <div class="wood-prop"><strong>Kwaliteit:</strong> BB/BB voor de werkplaats</div>
+        <div class="wood-prop"><strong>Prijs/m²:</strong> € 12–37 (12 mm)</div>
+        <div class="wood-prop"><strong>Lijm:</strong> WBP = waterbestendig</div>
+      </div>
+    </div>
+    <div class="wood-card">
+      <div class="wood-name">MDF-plaat</div>
+      <div class="wood-badges">
+        <span class="badge badge-medium">Homogeen</span>
+        <span class="badge badge-price-low">Goedkoop</span>
+      </div>
+      <p class="wood-desc">Fijne vezel geperst met hars. Zonder nerf — frees uitstekend tot in de details. Maar zwaar en gevoelig voor vocht. Voor sjablonen en inleggers — niet voor dragende onderdelen van mallen.</p>
+      <div class="wood-props">
+        <div class="wood-prop"><strong>Diktes:</strong> 6, 9, 12, 16, 19 mm</div>
+        <div class="wood-prop"><strong>Prijs/m²:</strong> € 8–25</div>
+        <div class="wood-prop"><strong>Let op:</strong> zwelt op in vocht</div>
+        <div class="wood-prop"><strong>Frees:</strong> scherp gereedschap</div>
+      </div>
+    </div>
+  </div>
+  <div class="page-footer">Meester Mallen · Gids houtsoorten</div>
+</div>
+
+<!-- ============ PAGE 7: VERGELIJKINGSTABEL ============ -->
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Gids houtsoorten · Vergelijking</span>
+    <span class="page-header-num">7</span>
+  </div>
+  <div class="page-content">
+    <h1>Vergelijkingstabel</h1>
+    <table class="cmp-table">
+      <thead>
+        <tr>
+          <th>Hout</th>
+          <th>Hardheid</th>
+          <th>Bewerk.</th>
+          <th>Vocht</th>
+          <th>Prijs</th>
+          <th>Beste voor</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Eik</td><td>★★★★</td><td>★★★</td><td>★★★★</td><td>Midden</td><td>Meubels, vloeren</td></tr>
+        <tr><td>Beuk</td><td>★★★★</td><td>★★★★</td><td>★★★</td><td>Laag</td><td>Mallen, speelgoed</td></tr>
+        <tr><td>Es</td><td>★★★★</td><td>★★★★</td><td>★★★</td><td>Midden</td><td>Stelen, veerkrachtige delen</td></tr>
+        <tr><td>Walnoot</td><td>★★★</td><td>★★★★</td><td>★★★★</td><td>Hoog</td><td>Premium meubels</td></tr>
+        <tr><td>Kers</td><td>★★★</td><td>★★★★</td><td>★★★</td><td>Midden</td><td>Kleine voorwerpen</td></tr>
+        <tr><td>Haagbeuk</td><td>★★★★★</td><td>★★</td><td>★★★★</td><td>Laag</td><td>Glijvlakken</td></tr>
+        <tr><td>Grenen</td><td>★★</td><td>★★★★★</td><td>★★</td><td>Laagste</td><td>Mallen, vormen</td></tr>
+        <tr><td>Vuren</td><td>★</td><td>★★★★★</td><td>★★</td><td>Laagste</td><td>Testonderdelen</td></tr>
+        <tr><td>Lariks</td><td>★★★</td><td>★★★★</td><td>★★★★★</td><td>Midden</td><td>Buitenonderdelen</td></tr>
+        <tr><td>Multiplex</td><td>★★★</td><td>★★★★★</td><td>★★★</td><td>Laag</td><td>Sleden, sjablonen</td></tr>
+        <tr><td>MDF</td><td>★★</td><td>★★★★★</td><td>★</td><td>Laagste</td><td>Gefreesde sjablonen</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="page-footer">Meester Mallen · Gids houtsoorten</div>
+</div>
+
+<!-- ============ PAGE 8: WAAR KOPEN ============ -->
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Gids houtsoorten · Inkoop</span>
+    <span class="page-header-num">8</span>
+  </div>
+  <div class="page-content">
+    <h1>Waar koop je hout in Nederland</h1>
+    <h2>Meest voorkomende mogelijkheden</h2>
+    <div class="wood-card">
+      <div class="wood-name">Bouwmarkten (Gamma, Karwei, Praxis, Hornbach)</div>
+      <p class="wood-desc" style="margin-bottom:0;">Grenen en vuren in verschillende profielen, multiplex, MDF. Geschikt voor beginners — het hout is recht en droog. Duurder dan de zagerij, maar gemakkelijk. Aanbod loofhout: minimaal.</p>
+    </div>
+    <div class="wood-card">
+      <div class="wood-name">Gespecialiseerde houthandels en zagerijen</div>
+      <p class="wood-desc" style="margin-bottom:0;">Beste keuze aan loofhout. Betere prijzen, mogelijkheid om op maat te laten zagen. Zoek in een straal van 50 km — Google „houthandel + [regio]". Veel houthandels verkopen ook online.</p>
+    </div>
+    <div class="wood-card">
+      <div class="wood-name">Webshops voor hout</div>
+      <p class="wood-desc" style="margin-bottom:0;">Gemakkelijk, thuisbezorgd, gegarandeerde vochtigheid. Geschikt voor kleinere bestellingen. Prijzen vergelijkbaar met de zagerij of iets hoger.</p>
+    </div>
+    <div class="wood-card">
+      <div class="wood-name">Lokale advertenties en Marktplaats</div>
+      <p class="wood-desc" style="margin-bottom:0;">Verrassend goede bron — hoveniers, boeren, de nalatenschap van de buurman. Soms echte vondsten (walnoot, kers, fruithout). Belangrijk: meet het vocht voor je koopt.</p>
+    </div>
+    <div class="info-box" style="margin-top:14pt;">
+      <div class="info-box-title">Wat je altijd in de werkplaats moet hebben</div>
+      <p>• <strong>Houtvochtmeter</strong> (~€ 20–40) — koop niet blind.<br>
+      • <strong>Basisvoorraad:</strong> 1–2 planken beuken 40 mm, 2–3 planken grenen 20 mm, 1 plaat multiplex 12 mm BB/BB.<br>
+      • <strong>Vuistregel:</strong> laat nieuw hout 2–4 weken in de werkplaats acclimatiseren voordat je gaat werken.</p>
+    </div>
+  </div>
+  <div class="page-footer">Meester Mallen · Gids houtsoorten</div>
+</div>
+
+<!-- ============ CLOSING PAGE ============ -->
+<div class="page page-last">
+  <div class="page-header">
+    <span class="page-header-title">Gids houtsoorten</span>
+    <span class="page-header-num">9</span>
+  </div>
+  <div class="page-content closing">
+    <div class="closing-check">✓</div>
+    <div class="closing-title">Nu weet je wat je kiest.</div>
+    <p class="closing-p">Het juiste hout is de basis van elk project. Nu heb je het overzicht — hardheid, prijs, waar je het koopt en waarvoor elke houtsoort geschikt is.</p>
+    <p class="closing-p">De plannen van Meester Mallen vertellen je altijd welk hout je moet gebruiken. Deze gids helpt je begrijpen waarom.</p>
+    <div class="closing-brand">Meester Mallen · 80 Plannen voor Werkplaatsmallen</div>
+  </div>
+  <div class="page-footer">Meester Mallen · Gids houtsoorten</div>
+</div>
+
+</body>
+</html>

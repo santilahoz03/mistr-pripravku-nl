@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<title>Timmermansgids — 150 begrippen NL/EN/DE</title>
+<style>
+@page { size: 210mm 297mm; margin: 0; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; background: #F4EFE4; color: #16191C; font-size: 11pt; }
+
+/* ---- COVER ---- */
+.cover {
+  page-break-after: always;
+  background: #14181C;
+  width: 210mm;
+  height: 297mm;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 30mm 25mm;
+}
+.cover-brand { font-size: 9pt; letter-spacing: .18em; text-transform: uppercase; color: #FFC21A; margin-bottom: 32pt; font-family: 'Courier New', monospace; }
+.cover-border { border: 2px solid #FFC21A; padding: 24pt 32pt; width: 100%; }
+.cover-title { font-size: 32pt; font-weight: 900; color: #FFC21A; letter-spacing: .05em; text-transform: uppercase; line-height: 1.1; margin: 0 0 12pt; }
+.cover-sub { font-size: 14pt; color: #A8B2BA; font-style: italic; margin: 0 0 20pt; }
+.cover-divider { width: 60pt; height: 2px; background: #FFC21A; margin: 20pt auto; }
+.cover-desc { font-size: 10pt; color: #A8B2BA; line-height: 1.6; }
+
+/* ---- INNER PAGES ---- */
+.page {
+  page-break-after: always;
+  width: 210mm;
+  min-height: 297mm;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+.page-header {
+  background: #14181C;
+  color: #FFC21A;
+  padding: 8pt 14pt;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-shrink: 0;
+}
+.page-header-title { font-size: 8pt; letter-spacing: .14em; text-transform: uppercase; font-family: 'Courier New', monospace; }
+.page-header-num { font-size: 8pt; font-family: 'Courier New', monospace; }
+.page-content { padding: 12pt 14pt; flex: 1; }
+.page-footer { text-align: center; font-size: 7.5pt; color: #7A838A; padding: 6pt 14pt 10pt; font-family: 'Courier New', monospace; border-top: 1px solid #E1D9C8; }
+
+/* ---- INTRO PAGE ---- */
+.intro-heading { font-size: 16pt; font-weight: 900; color: #14181C; margin: 0 0 14pt; }
+.intro-p { font-size: 10.5pt; line-height: 1.65; color: #4A5259; margin: 0 0 10pt; }
+.intro-box { background: #fff; border: 1px solid #E1D9C8; border-left: 4px solid #FFC21A; border-radius: 6pt; padding: 10pt 14pt; margin: 16pt 0; }
+.intro-box-title { font-size: 9pt; font-weight: 700; text-transform: uppercase; letter-spacing: .1em; color: #FFC21A; margin: 0 0 6pt; font-family: 'Courier New', monospace; }
+.cols-row { display: flex; gap: 10pt; margin-top: 8pt; }
+.col-badge { flex: 1; background: #14181C; color: #FFC21A; border-radius: 6pt; padding: 8pt 10pt; text-align: center; font-size: 9pt; font-weight: 700; letter-spacing: .08em; }
+
+/* ---- DICTIONARY TABLE ---- */
+.dict-table { width: 100%; border-collapse: collapse; }
+.dict-table thead tr { background: #1B2126; }
+.dict-table thead th { color: #FFC21A; font-size: 8pt; letter-spacing: .12em; text-transform: uppercase; padding: 7pt 8pt; text-align: left; font-family: 'Courier New', monospace; border-bottom: 2px solid #FFC21A; }
+.dict-table thead th:first-child { width: 7%; text-align: center; }
+.dict-table thead th:nth-child(2) { width: 31%; }
+.dict-table thead th:nth-child(3) { width: 31%; }
+.dict-table thead th:last-child { width: 31%; }
+.dict-table tbody tr:nth-child(odd)  { background: #F4EFE4; }
+.dict-table tbody tr:nth-child(even) { background: #fff; }
+.dict-table tbody td { padding: 9pt 8pt; border-bottom: 1px solid #E1D9C8; vertical-align: top; line-height: 1.35; }
+.dict-table tbody td:first-child { font-size: 8pt; color: #5B9BFF; font-family: 'Courier New', monospace; text-align: center; font-weight: 700; padding-top: 11pt; }
+.dict-table tbody td:nth-child(2) { font-weight: 700; font-size: 10.5pt; color: #16191C; }
+.dict-table tbody td:nth-child(3) { font-size: 10pt; color: #4A5259; }
+.dict-table tbody td:last-child { font-size: 10pt; color: #4A5259; font-style: italic; }
+
+/* ---- SECTION LABEL ---- */
+.section-label { font-size: 7.5pt; letter-spacing: .12em; text-transform: uppercase; color: #5B9BFF; font-family: 'Courier New', monospace; font-weight: 700; margin: 0 0 8pt; border-bottom: 1px solid #E1D9C8; padding-bottom: 4pt; }
+
+/* ---- CLOSING PAGE ---- */
+.closing { display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 50pt 30pt; flex: 1; }
+.closing-check { font-size: 48pt; margin-bottom: 16pt; }
+.closing-title { font-size: 20pt; font-weight: 900; color: #14181C; margin: 0 0 16pt; }
+.closing-p { font-size: 11pt; color: #4A5259; line-height: 1.65; max-width: 320pt; margin: 0 auto 10pt; }
+.closing-brand { margin-top: 28pt; font-size: 9pt; letter-spacing: .14em; text-transform: uppercase; color: #FFC21A; font-family: 'Courier New', monospace; }
+</style>
+</head>
+<body>
+
+<!-- ============ COVER ============ -->
+<div class="cover">
+  <div class="cover-brand">Meester Mallen · Naslagwerk</div>
+  <div class="cover-border">
+    <div class="cover-title">Timmermans-<br>gids</div>
+    <div class="cover-sub">150 begrippen NL / EN / DE</div>
+    <div class="cover-divider"></div>
+    <div class="cover-desc">Timmermans- en meubelmakersbegrippen in het Nederlands, Engels en Duits.<br>Voor het werken met Engelse forums en Duitse webshops.</div>
+  </div>
+</div>
+
+<!-- ============ INTRO ============ -->
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Timmermansgids · 150 begrippen NL/EN/DE</span>
+    <span class="page-header-num">1</span>
+  </div>
+  <div class="page-content">
+    <div class="intro-heading">Zo gebruik je deze gids</div>
+    <p class="intro-p">Deze gids bevat 150 timmermans- en meubelmakersbegrippen. Elke term staat in drie talen: Nederlands, Engels en Duits.</p>
+    <p class="intro-p">Kom je een Engelse term tegen in een handleiding van een buitenlands forum of een Duits woord in een webshop met gereedschap? Zoek de Nederlandse term op, kijk in de tweede of derde kolom — en je weet waar je naar moet zoeken.</p>
+    <div class="intro-box">
+      <div class="intro-box-title">Volgorde van de kolommen</div>
+      <div class="cols-row">
+        <div class="col-badge">NEDERLANDS</div>
+        <div class="col-badge">ENGLISH</div>
+        <div class="col-badge">DEUTSCH</div>
+      </div>
+    </div>
+    <p class="intro-p">De begrippen zijn verdeeld in thematische groepen: <strong>gereedschap</strong>, <strong>mallen (jigs)</strong>, <strong>verbindingen</strong>, <strong>materialen</strong>, <strong>bewerking</strong>, <strong>oppervlaktebehandeling</strong>, <strong>houteigenschappen</strong>, <strong>meten</strong>, <strong>veiligheid</strong> en <strong>tekenbegrippen</strong>.</p>
+    <p class="intro-p">De nummers van de begrippen (001–150) lopen door. De paginanummers staan rechtsboven op elke pagina.</p>
+  </div>
+  <div class="page-footer">Meester Mallen · Timmermansgids · 150 begrippen NL/EN/DE</div>
+</div>
+
+<!-- ============ DICTIONARY PAGES ============ -->
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Timmermansgids · 150 begrippen NL/EN/DE</span>
+    <span class="page-header-num">2</span>
+  </div>
+  <div class="page-content">
+    <div class="section-label">Basisgereedschap / Basic tools / Grundwerkzeuge</div>
+    <table class="dict-table">
+      <thead><tr><th>#</th><th>Nederlands</th><th>English</th><th>Deutsch</th></tr></thead>
+      <tbody>
+        <tr><td>001</td><td>Handzaag</td><td>Handsaw</td><td>Handsäge</td></tr>
+        <tr><td>002</td><td>Handcirkelzaag</td><td>Circular saw</td><td>Handkreissäge</td></tr>
+        <tr><td>003</td><td>Tafelcirkelzaag</td><td>Table saw</td><td>Tischkreissäge</td></tr>
+        <tr><td>004</td><td>Decoupeerzaag</td><td>Jigsaw</td><td>Stichsäge</td></tr>
+        <tr><td>005</td><td>Bovenfrees</td><td>Router</td><td>Oberfräse</td></tr>
+        <tr><td>006</td><td>Boormachine</td><td>Drill</td><td>Bohrmaschine</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="page-footer">Meester Mallen · Timmermansgids · 150 begrippen NL/EN/DE</div>
+</div>
+
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Timmermansgids · 150 begrippen NL/EN/DE</span>
+    <span class="page-header-num">3</span>
+  </div>
+  <div class="page-content">
+    <div class="section-label">Gereedschap (vervolg) / Tools continued / Werkzeuge (Fortsetzung)</div>
+    <table class="dict-table">
+      <thead><tr><th>#</th><th>Nederlands</th><th>English</th><th>Deutsch</th></tr></thead>
+      <tbody>
+        <tr><td>007</td><td>Kolomboormachine</td><td>Drill press</td><td>Säulenbohrmaschine</td></tr>
+        <tr><td>008</td><td>Beitel</td><td>Chisel</td><td>Stemmeisen</td></tr>
+        <tr><td>009</td><td>Handschaaf</td><td>Hand plane</td><td>Hobel</td></tr>
+        <tr><td>010</td><td>Rasp</td><td>Rasp</td><td>Raspel</td></tr>
+        <tr><td>011</td><td>Klem</td><td>Clamp</td><td>Zwinge</td></tr>
+        <tr><td>012</td><td>Verstekzaag</td><td>Miter saw</td><td>Gehrungssäge</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="page-footer">Meester Mallen · Timmermansgids · 150 begrippen NL/EN/DE</div>
+</div>
+
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Timmermansgids · 150 begrippen NL/EN/DE</span>
+    <span class="page-header-num">4</span>
+  </div>
+  <div class="page-content">
+    <div class="section-label">Gereedschap en meten / Tools &amp; measuring / Werkzeuge und Messen</div>
+    <table class="dict-table">
+      <thead><tr><th>#</th><th>Nederlands</th><th>English</th><th>Deutsch</th></tr></thead>
+      <tbody>
+        <tr><td>013</td><td>Lintzaag</td><td>Band saw</td><td>Bandsäge</td></tr>
+        <tr><td>014</td><td>Schuurmachine</td><td>Sander</td><td>Schleifer</td></tr>
+        <tr><td>015</td><td>Schuifmaat</td><td>Vernier caliper</td><td>Schieblehre</td></tr>
+        <tr><td>016</td><td>Combinatiewinkelhaak</td><td>Combination square</td><td>Winkellineal</td></tr>
+        <tr><td>017</td><td>Duimstok</td><td>Folding rule</td><td>Gliedermaßstab</td></tr>
+        <tr><td>018</td><td>Zwaaihaak</td><td>Bevel gauge</td><td>Winkelmesser</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="page-footer">Meester Mallen · Timmermansgids · 150 begrippen NL/EN/DE</div>
+</div>
+
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Timmermansgids · 150 begrippen NL/EN/DE</span>
+    <span class="page-header-num">5</span>
+  </div>
+  <div class="page-content">
+    <div class="section-label">Mallen / Jigs &amp; fixtures / Vorrichtungen</div>
+    <table class="dict-table">
+      <thead><tr><th>#</th><th>Nederlands</th><th>English</th><th>Deutsch</th></tr></thead>
+      <tbody>
+        <tr><td>019</td><td>Geleidingsrail</td><td>Guide rail</td><td>Führungsschiene</td></tr>
+        <tr><td>020</td><td>Kapslede</td><td>Crosscut sled</td><td>Querschnittschlitten</td></tr>
+        <tr><td>021</td><td>Lengteaanslag</td><td>Stop block</td><td>Längenanschlag</td></tr>
+        <tr><td>022</td><td>Deuvelmal</td><td>Doweling jig</td><td>Dübellehre</td></tr>
+        <tr><td>023</td><td>Frezentafel</td><td>Router table</td><td>Frästisch</td></tr>
+        <tr><td>024</td><td>Wigklem</td><td>Wedge clamp</td><td>Keilklemme</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="page-footer">Meester Mallen · Timmermansgids · 150 begrippen NL/EN/DE</div>
+</div>
+
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Timmermansgids · 150 begrippen NL/EN/DE</span>
+    <span class="page-header-num">6</span>
+  </div>
+  <div class="page-content">
+    <div class="section-label">Mallen (vervolg) / Jigs continued / Vorrichtungen (Fortsetzung)</div>
+    <table class="dict-table">
+      <thead><tr><th>#</th><th>Nederlands</th><th>English</th><th>Deutsch</th></tr></thead>
+      <tbody>
+        <tr><td>025</td><td>Trommelschuurmachine</td><td>Drum sander</td><td>Trommelsschleifer</td></tr>
+        <tr><td>026</td><td>Cirkelmal</td><td>Circle jig</td><td>Kreisfräs-Vorrichtung</td></tr>
+        <tr><td>027</td><td>Vingerlasmal</td><td>Box joint jig</td><td>Fingergelenk-Vorrichtung</td></tr>
+        <tr><td>028</td><td>Vlakfreesmal</td><td>Flattening jig</td><td>Planierfräs-Vorrichtung</td></tr>
+        <tr><td>029</td><td>Pocketgatenmal</td><td>Pocket hole jig</td><td>Taschenloch-Vorrichtung</td></tr>
+        <tr><td>030</td><td>Zwaluwstaartsjabloon</td><td>Dovetail template</td><td>Schwalbenschwanz-Schablone</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="page-footer">Meester Mallen · Timmermansgids · 150 begrippen NL/EN/DE</div>
+</div>
+
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Timmermansgids · 150 begrippen NL/EN/DE</span>
+    <span class="page-header-num">7</span>
+  </div>
+  <div class="page-content">
+    <div class="section-label">Verbindingen / Wood joints / Holzverbindungen</div>
+    <table class="dict-table">
+      <thead><tr><th>#</th><th>Nederlands</th><th>English</th><th>Deutsch</th></tr></thead>
+      <tbody>
+        <tr><td>031</td><td>Deuvelverbinding</td><td>Dowel joint</td><td>Dübelverbindung</td></tr>
+        <tr><td>032</td><td>Vingerverbinding</td><td>Box joint</td><td>Fingerverbindung</td></tr>
+        <tr><td>033</td><td>Zwaluwstaartverbinding</td><td>Dovetail joint</td><td>Schwalbenschwanzverbindung</td></tr>
+        <tr><td>034</td><td>Stompe verbinding</td><td>Butt joint</td><td>Stumpfstoß</td></tr>
+        <tr><td>035</td><td>Pocketgatverbinding</td><td>Pocket hole joint</td><td>Taschenlochverbindung</td></tr>
+        <tr><td>036</td><td>Lamellenverbinding</td><td>Biscuit joint</td><td>Lamellenverbindung</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="page-footer">Meester Mallen · Timmermansgids · 150 begrippen NL/EN/DE</div>
+</div>
+
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Timmermansgids · 150 begrippen NL/EN/DE</span>
+    <span class="page-header-num">8</span>
+  </div>
+  <div class="page-content">
+    <div class="section-label">Verbindingen en materialen / Joints &amp; materials / Verbindungen und Materialien</div>
+    <table class="dict-table">
+      <thead><tr><th>#</th><th>Nederlands</th><th>English</th><th>Deutsch</th></tr></thead>
+      <tbody>
+        <tr><td>037</td><td>Messing en groef</td><td>Tongue and groove</td><td>Nut und Feder</td></tr>
+        <tr><td>038</td><td>Pen-en-gatverbinding</td><td>Tenon and mortise</td><td>Zapfen und Zapfenloch</td></tr>
+        <tr><td>039</td><td>Halfhoutse verbinding</td><td>Lap joint</td><td>Überlappungsverbindung</td></tr>
+        <tr><td>040</td><td>Hoekverbinding</td><td>Corner joint</td><td>Eckverbindung</td></tr>
+        <tr><td>041</td><td>Multiplex</td><td>Plywood</td><td>Sperrholz</td></tr>
+        <tr><td>042</td><td>MDF-plaat</td><td>MDF board</td><td>MDF-Platte</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="page-footer">Meester Mallen · Timmermansgids · 150 begrippen NL/EN/DE</div>
+</div>
+
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Timmermansgids · 150 begrippen NL/EN/DE</span>
+    <span class="page-header-num">9</span>
+  </div>
+  <div class="page-content">
+    <div class="section-label">Materialen — houtsoorten / Wood species / Holzarten</div>
+    <table class="dict-table">
+      <thead><tr><th>#</th><th>Nederlands</th><th>English</th><th>Deutsch</th></tr></thead>
+      <tbody>
+        <tr><td>043</td><td>Massief hout</td><td>Solid wood</td><td>Massivholz</td></tr>
+        <tr><td>044</td><td>Eik</td><td>Oak</td><td>Eiche</td></tr>
+        <tr><td>045</td><td>Beuk</td><td>Beech</td><td>Buche</td></tr>
+        <tr><td>046</td><td>Grenen</td><td>Pine</td><td>Kiefer</td></tr>
+        <tr><td>047</td><td>Vuren</td><td>Spruce</td><td>Fichte</td></tr>
+        <tr><td>048</td><td>Es</td><td>Ash</td><td>Esche</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="page-footer">Meester Mallen · Timmermansgids · 150 begrippen NL/EN/DE</div>
+</div>
+
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Timmermansgids · 150 begrippen NL/EN/DE</span>
+    <span class="page-header-num">10</span>
+  </div>
+  <div class="page-content">
+    <div class="section-label">Materialen en bevestigingsmiddelen / Materials &amp; fasteners / Materialien und Verbindungselemente</div>
+    <table class="dict-table">
+      <thead><tr><th>#</th><th>Nederlands</th><th>English</th><th>Deutsch</th></tr></thead>
+      <tbody>
+        <tr><td>049</td><td>Kers</td><td>Cherry</td><td>Kirsche</td></tr>
+        <tr><td>050</td><td>Walnoot</td><td>Walnut</td><td>Walnuss</td></tr>
+        <tr><td>051</td><td>Spijker</td><td>Nail</td><td>Nagel</td></tr>
+        <tr><td>052</td><td>Schroef</td><td>Screw</td><td>Schraube</td></tr>
+        <tr><td>053</td><td>Deuvel</td><td>Dowel</td><td>Dübel</td></tr>
+        <tr><td>054</td><td>Beslag</td><td>Hardware fittings</td><td>Beschläge</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="page-footer">Meester Mallen · Timmermansgids · 150 begrippen NL/EN/DE</div>
+</div>
+
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Timmermansgids · 150 begrippen NL/EN/DE</span>
+    <span class="page-header-num">11</span>
+  </div>
+  <div class="page-content">
+    <div class="section-label">Maten en tekeningen / Dimensions &amp; drawings / Maße und Zeichnungen</div>
+    <table class="dict-table">
+      <thead><tr><th>#</th><th>Nederlands</th><th>English</th><th>Deutsch</th></tr></thead>
+      <tbody>
+        <tr><td>055</td><td>Lengte</td><td>Length</td><td>Länge</td></tr>
+        <tr><td>056</td><td>Breedte</td><td>Width</td><td>Breite</td></tr>
+        <tr><td>057</td><td>Hoogte</td><td>Height</td><td>Höhe</td></tr>
+        <tr><td>058</td><td>Dikte</td><td>Thickness</td><td>Stärke</td></tr>
+        <tr><td>059</td><td>Diameter</td><td>Diameter</td><td>Durchmesser</td></tr>
+        <tr><td>060</td><td>Tolerantie</td><td>Tolerance</td><td>Toleranz</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="page-footer">Meester Mallen · Timmermansgids · 150 begrippen NL/EN/DE</div>
+</div>
+
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Timmermansgids · 150 begrippen NL/EN/DE</span>
+    <span class="page-header-num">12</span>
+  </div>
+  <div class="page-content">
+    <div class="section-label">Maten en zaagsneden / Dimensions &amp; cuts / Maße und Schnitte</div>
+    <table class="dict-table">
+      <thead><tr><th>#</th><th>Nederlands</th><th>English</th><th>Deutsch</th></tr></thead>
+      <tbody>
+        <tr><td>061</td><td>Evenwijdigheid</td><td>Parallelism</td><td>Parallelität</td></tr>
+        <tr><td>062</td><td>Dwarssnede</td><td>Crosscut</td><td>Querschnitt</td></tr>
+        <tr><td>063</td><td>Langssnede</td><td>Rip cut</td><td>Längsschnitt</td></tr>
+        <tr><td>064</td><td>Verstekzaagsnede</td><td>Miter cut</td><td>Gehrungsschnitt</td></tr>
+        <tr><td>065</td><td>Tapse zaagsnede</td><td>Taper cut</td><td>Verjüngungsschnitt</td></tr>
+        <tr><td>066</td><td>Radiusuitsnijding</td><td>Radius cut</td><td>Radiusschnitt</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="page-footer">Meester Mallen · Timmermansgids · 150 begrippen NL/EN/DE</div>
+</div>
+
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Timmermansgids · 150 begrippen NL/EN/DE</span>
+    <span class="page-header-num">13</span>
+  </div>
+  <div class="page-content">
+    <div class="section-label">Bewerking / Woodworking operations / Holzbearbeitungsvorgänge</div>
+    <table class="dict-table">
+      <thead><tr><th>#</th><th>Nederlands</th><th>English</th><th>Deutsch</th></tr></thead>
+      <tbody>
+        <tr><td>067</td><td>Schaven</td><td>Planing</td><td>Hobeln</td></tr>
+        <tr><td>068</td><td>Frezen</td><td>Routing</td><td>Fräsen</td></tr>
+        <tr><td>069</td><td>Schuren</td><td>Sanding</td><td>Schleifen</td></tr>
+        <tr><td>070</td><td>Boren</td><td>Drilling</td><td>Bohren</td></tr>
+        <tr><td>071</td><td>Lijmen</td><td>Gluing</td><td>Leimen</td></tr>
+        <tr><td>072</td><td>Inklemmen</td><td>Clamping</td><td>Einspannen</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="page-footer">Meester Mallen · Timmermansgids · 150 begrippen NL/EN/DE</div>
+</div>
+
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Timmermansgids · 150 begrippen NL/EN/DE</span>
+    <span class="page-header-num">14</span>
+  </div>
+  <div class="page-content">
+    <div class="section-label">Oppervlaktebehandeling / Surface treatment / Oberflächenbehandlung</div>
+    <table class="dict-table">
+      <thead><tr><th>#</th><th>Nederlands</th><th>English</th><th>Deutsch</th></tr></thead>
+      <tbody>
+        <tr><td>073</td><td>Lakken</td><td>Varnishing</td><td>Lackieren</td></tr>
+        <tr><td>074</td><td>Oliën</td><td>Oiling</td><td>Einölen</td></tr>
+        <tr><td>075</td><td>Lazuur</td><td>Wood stain</td><td>Lasur</td></tr>
+        <tr><td>076</td><td>Grondlaag</td><td>Primer</td><td>Grundierung</td></tr>
+        <tr><td>077</td><td>Schuurpapier</td><td>Sandpaper</td><td>Schleifpapier</td></tr>
+        <tr><td>078</td><td>Korrelgrootte</td><td>Grit</td><td>Körnung</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="page-footer">Meester Mallen · Timmermansgids · 150 begrippen NL/EN/DE</div>
+</div>
+
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Timmermansgids · 150 begrippen NL/EN/DE</span>
+    <span class="page-header-num">15</span>
+  </div>
+  <div class="page-content">
+    <div class="section-label">Oppervlaktebehandeling (vervolg) / Surface treatment continued / Oberflächenbehandlung (Fortsetzung)</div>
+    <table class="dict-table">
+      <thead><tr><th>#</th><th>Nederlands</th><th>English</th><th>Deutsch</th></tr></thead>
+      <tbody>
+        <tr><td>079</td><td>Tussenschuren</td><td>Intermediate sanding</td><td>Zwischenschliff</td></tr>
+        <tr><td>080</td><td>Was</td><td>Wax</td><td>Wachs</td></tr>
+        <tr><td>081</td><td>Hardwasolie</td><td>Hard oil</td><td>Hartwachs-Öl</td></tr>
+        <tr><td>082</td><td>Bellen in de lak</td><td>Bubbled varnish</td><td>Aufgeblähter Lack</td></tr>
+        <tr><td>083</td><td>Gescheurde lak</td><td>Cracked varnish</td><td>Gerissener Lack</td></tr>
+        <tr><td>084</td><td>Poreus oppervlak</td><td>Porous surface</td><td>Poröse Oberfläche</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="page-footer">Meester Mallen · Timmermansgids · 150 begrippen NL/EN/DE</div>
+</div>
+
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Timmermansgids · 150 begrippen NL/EN/DE</span>
+    <span class="page-header-num">16</span>
+  </div>
+  <div class="page-content">
+    <div class="section-label">Houteigenschappen / Wood properties / Holzeigenschaften</div>
+    <table class="dict-table">
+      <thead><tr><th>#</th><th>Nederlands</th><th>English</th><th>Deutsch</th></tr></thead>
+      <tbody>
+        <tr><td>085</td><td>Vochtigheid</td><td>Moisture</td><td>Feuchtigkeit</td></tr>
+        <tr><td>086</td><td>Krimp</td><td>Shrinkage</td><td>Schwindung</td></tr>
+        <tr><td>087</td><td>Zwelling</td><td>Swelling</td><td>Quellung</td></tr>
+        <tr><td>088</td><td>Hardheid</td><td>Hardness</td><td>Härte</td></tr>
+        <tr><td>089</td><td>Luchtgedroogd</td><td>Air-dried</td><td>Luftgetrocknet</td></tr>
+        <tr><td>090</td><td>Kunstmatig gedroogd</td><td>Kiln-dried</td><td>Kammergetrocknet</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="page-footer">Meester Mallen · Timmermansgids · 150 begrippen NL/EN/DE</div>
+</div>
+
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Timmermansgids · 150 begrippen NL/EN/DE</span>
+    <span class="page-header-num">17</span>
+  </div>
+  <div class="page-content">
+    <div class="section-label">Houtfouten en plaatdelen / Wood defects &amp; board parts / Holzfehler und Plattenteile</div>
+    <table class="dict-table">
+      <thead><tr><th>#</th><th>Nederlands</th><th>English</th><th>Deutsch</th></tr></thead>
+      <tbody>
+        <tr><td>091</td><td>Kwast</td><td>Knot</td><td>Ast</td></tr>
+        <tr><td>092</td><td>Scheur</td><td>Crack</td><td>Riss</td></tr>
+        <tr><td>093</td><td>Kromtrekken</td><td>Bow</td><td>Durchbiegung</td></tr>
+        <tr><td>094</td><td>Zichtzijde (bovenvlak)</td><td>Face</td><td>Sichtfläche</td></tr>
+        <tr><td>095</td><td>Achterzijde (onderzijde)</td><td>Back</td><td>Rückseite</td></tr>
+        <tr><td>096</td><td>Houtnerf</td><td>Wood grain</td><td>Faserrichtung</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="page-footer">Meester Mallen · Timmermansgids · 150 begrippen NL/EN/DE</div>
+</div>
+
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Timmermansgids · 150 begrippen NL/EN/DE</span>
+    <span class="page-header-num">18</span>
+  </div>
+  <div class="page-content">
+    <div class="section-label">Plaatdelen en positionering / Board parts &amp; positioning / Plattenteile und Positionierung</div>
+    <table class="dict-table">
+      <thead><tr><th>#</th><th>Nederlands</th><th>English</th><th>Deutsch</th></tr></thead>
+      <tbody>
+        <tr><td>097</td><td>Rand</td><td>Edge</td><td>Kante</td></tr>
+        <tr><td>098</td><td>Kopshout (kopse kant)</td><td>End grain</td><td>Stirnholz</td></tr>
+        <tr><td>099</td><td>Aanslag</td><td>Fence</td><td>Anschlag</td></tr>
+        <tr><td>100</td><td>Stop</td><td>Stop</td><td>Stopper</td></tr>
+        <tr><td>101</td><td>Geleidegroef</td><td>Guide groove / T-track</td><td>Führungsnut</td></tr>
+        <tr><td>102</td><td>Parallelaanslag</td><td>Parallel fence</td><td>Parallelanschlag</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="page-footer">Meester Mallen · Timmermansgids · 150 begrippen NL/EN/DE</div>
+</div>
+
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Timmermansgids · 150 begrippen NL/EN/DE</span>
+    <span class="page-header-num">19</span>
+  </div>
+  <div class="page-content">
+    <div class="section-label">Klemmen en bankschroeven / Clamps &amp; vises / Spannmittel</div>
+    <table class="dict-table">
+      <thead><tr><th>#</th><th>Nederlands</th><th>English</th><th>Deutsch</th></tr></thead>
+      <tbody>
+        <tr><td>103</td><td>C-klem</td><td>G-clamp</td><td>G-Zwinge</td></tr>
+        <tr><td>104</td><td>Snelspanklem</td><td>Quick clamp</td><td>Schnellspanner</td></tr>
+        <tr><td>105</td><td>Hoekklem</td><td>Corner clamp</td><td>Eckzwinge</td></tr>
+        <tr><td>106</td><td>Bandklem</td><td>Band clamp</td><td>Bandklemme</td></tr>
+        <tr><td>107</td><td>Bankschroef</td><td>Vise</td><td>Schraubstock</td></tr>
+        <tr><td>108</td><td>Uitloopsteun</td><td>Outfeed support</td><td>Auslaufunterstützung</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="page-footer">Meester Mallen · Timmermansgids · 150 begrippen NL/EN/DE</div>
+</div>
+
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Timmermansgids · 150 begrippen NL/EN/DE</span>
+    <span class="page-header-num">20</span>
+  </div>
+  <div class="page-content">
+    <div class="section-label">Werkplaats / Workshop / Werkstatt</div>
+    <table class="dict-table">
+      <thead><tr><th>#</th><th>Nederlands</th><th>English</th><th>Deutsch</th></tr></thead>
+      <tbody>
+        <tr><td>109</td><td>Werkbank</td><td>Workbench</td><td>Werkbank</td></tr>
+        <tr><td>110</td><td>Afzuiging</td><td>Dust extraction</td><td>Absaugung</td></tr>
+        <tr><td>111</td><td>Wandbevestiging</td><td>Wall mount / pegboard</td><td>Wandhalterung</td></tr>
+        <tr><td>112</td><td>Gereedschapsrek</td><td>Tool rack</td><td>Werkzeuggestell</td></tr>
+        <tr><td>113</td><td>Luchttoevoer</td><td>Air supply</td><td>Druckluftversorgung</td></tr>
+        <tr><td>114</td><td>Werkplaatsverlichting</td><td>Workshop light</td><td>Werkstattleuchte</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="page-footer">Meester Mallen · Timmermansgids · 150 begrippen NL/EN/DE</div>
+</div>
+
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Timmermansgids · 150 begrippen NL/EN/DE</span>
+    <span class="page-header-num">21</span>
+  </div>
+  <div class="page-content">
+    <div class="section-label">Meten en aftekenen / Measuring &amp; marking / Messen und Anreißen</div>
+    <table class="dict-table">
+      <thead><tr><th>#</th><th>Nederlands</th><th>English</th><th>Deutsch</th></tr></thead>
+      <tbody>
+        <tr><td>115</td><td>Referentielijn</td><td>Reference line</td><td>Bezugslinie</td></tr>
+        <tr><td>116</td><td>Meetklok</td><td>Dial gauge</td><td>Messuhr</td></tr>
+        <tr><td>117</td><td>Precisiewinkelhaak</td><td>Precision square</td><td>Präzisionswinkel</td></tr>
+        <tr><td>118</td><td>Waterpas</td><td>Spirit level</td><td>Wasserwaage</td></tr>
+        <tr><td>119</td><td>Aanrijsmes</td><td>Marking knife</td><td>Anreißmesser</td></tr>
+        <tr><td>120</td><td>Passer</td><td>Compass</td><td>Zirkel</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="page-footer">Meester Mallen · Timmermansgids · 150 begrippen NL/EN/DE</div>
+</div>
+
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Timmermansgids · 150 begrippen NL/EN/DE</span>
+    <span class="page-header-num">22</span>
+  </div>
+  <div class="page-content">
+    <div class="section-label">Veiligheid / Safety / Sicherheit</div>
+    <table class="dict-table">
+      <thead><tr><th>#</th><th>Nederlands</th><th>English</th><th>Deutsch</th></tr></thead>
+      <tbody>
+        <tr><td>121</td><td>Terugslag</td><td>Kickback</td><td>Rückschlag</td></tr>
+        <tr><td>122</td><td>Veiligheidsbril</td><td>Safety glasses</td><td>Schutzbrille</td></tr>
+        <tr><td>123</td><td>Gehoorbescherming</td><td>Ear protection</td><td>Gehörschutz</td></tr>
+        <tr><td>124</td><td>Stofmasker</td><td>Respirator / dust mask</td><td>Atemschutzmaske</td></tr>
+        <tr><td>125</td><td>Beschermkap</td><td>Guard / blade cover</td><td>Schutzabdeckung</td></tr>
+        <tr><td>126</td><td>Stekker uit het stopcontact halen</td><td>Unplug / disconnect power</td><td>Stecker ziehen</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="page-footer">Meester Mallen · Timmermansgids · 150 begrippen NL/EN/DE</div>
+</div>
+
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Timmermansgids · 150 begrippen NL/EN/DE</span>
+    <span class="page-header-num">23</span>
+  </div>
+  <div class="page-content">
+    <div class="section-label">Gevorderde elementen / Advanced features / Fortgeschrittene Elemente</div>
+    <table class="dict-table">
+      <thead><tr><th>#</th><th>Nederlands</th><th>English</th><th>Deutsch</th></tr></thead>
+      <tbody>
+        <tr><td>127</td><td>Zwaluwstaartgroef</td><td>Dovetail slot</td><td>Schwalbenschwanznut</td></tr>
+        <tr><td>128</td><td>Verzinken</td><td>Countersink</td><td>Einsenken</td></tr>
+        <tr><td>129</td><td>Afschuining</td><td>Chamfer</td><td>Fase</td></tr>
+        <tr><td>130</td><td>Afronding</td><td>Roundover</td><td>Verrundung</td></tr>
+        <tr><td>131</td><td>Groef</td><td>Groove</td><td>Nut</td></tr>
+        <tr><td>132</td><td>Sponning</td><td>Rabbet</td><td>Falz</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="page-footer">Meester Mallen · Timmermansgids · 150 begrippen NL/EN/DE</div>
+</div>
+
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Timmermansgids · 150 begrippen NL/EN/DE</span>
+    <span class="page-header-num">24</span>
+  </div>
+  <div class="page-content">
+    <div class="section-label">Profielen en details / Profiles &amp; details / Profile und Details</div>
+    <table class="dict-table">
+      <thead><tr><th>#</th><th>Nederlands</th><th>English</th><th>Deutsch</th></tr></thead>
+      <tbody>
+        <tr><td>133</td><td>Profiel</td><td>Profile</td><td>Profil</td></tr>
+        <tr><td>134</td><td>Overstek</td><td>Overhang</td><td>Überstand</td></tr>
+        <tr><td>135</td><td>Spleet</td><td>Gap</td><td>Spalt</td></tr>
+        <tr><td>136</td><td>Naad</td><td>Seam</td><td>Fuge</td></tr>
+        <tr><td>137</td><td>Speling</td><td>Clearance</td><td>Spielraum</td></tr>
+        <tr><td>138</td><td>Gebogen zaagsnede</td><td>Curved cut</td><td>Kurveneinschnitt</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="page-footer">Meester Mallen · Timmermansgids · 150 begrippen NL/EN/DE</div>
+</div>
+
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Timmermansgids · 150 begrippen NL/EN/DE</span>
+    <span class="page-header-num">25</span>
+  </div>
+  <div class="page-content">
+    <div class="section-label">Tekenbegrippen / Drawing terms / Zeichnungsbegriffe</div>
+    <table class="dict-table">
+      <thead><tr><th>#</th><th>Nederlands</th><th>English</th><th>Deutsch</th></tr></thead>
+      <tbody>
+        <tr><td>139</td><td>Zaaglijst</td><td>Cut list</td><td>Zuschnittliste</td></tr>
+        <tr><td>140</td><td>Maattekening</td><td>Dimensional drawing</td><td>Maßzeichnung</td></tr>
+        <tr><td>141</td><td>Schaal 1:1</td><td>Full-scale template</td><td>Maßstab 1:1</td></tr>
+        <tr><td>142</td><td>Bovenaanzicht</td><td>Top view</td><td>Draufsicht</td></tr>
+        <tr><td>143</td><td>Zijaanzicht</td><td>Side view</td><td>Seitenansicht</td></tr>
+        <tr><td>144</td><td>Vooraanzicht</td><td>Front view</td><td>Vorderansicht</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="page-footer">Meester Mallen · Timmermansgids · 150 begrippen NL/EN/DE</div>
+</div>
+
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Timmermansgids · 150 begrippen NL/EN/DE</span>
+    <span class="page-header-num">26</span>
+  </div>
+  <div class="page-content">
+    <div class="section-label">Montage en afronding / Assembly &amp; final / Montage und Abschluss</div>
+    <table class="dict-table">
+      <thead><tr><th>#</th><th>Nederlands</th><th>English</th><th>Deutsch</th></tr></thead>
+      <tbody>
+        <tr><td>145</td><td>Voormontage</td><td>Pre-assembly</td><td>Vormontage</td></tr>
+        <tr><td>146</td><td>Uitlijnen</td><td>To align</td><td>Ausrichten</td></tr>
+        <tr><td>147</td><td>Vastdraaien</td><td>To tighten</td><td>Festziehen</td></tr>
+        <tr><td>148</td><td>Framebouw</td><td>Frame construction</td><td>Rahmenbau</td></tr>
+        <tr><td>149</td><td>Waterbestendige lijm</td><td>Waterproof glue</td><td>Wasserdichter Leim</td></tr>
+        <tr><td>150</td><td>Doorzichtig sjabloon</td><td>Clear template</td><td>Transparente Schablone</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="page-footer">Meester Mallen · Timmermansgids · 150 begrippen NL/EN/DE</div>
+</div>
+
+<!-- ============ CLOSING PAGE ============ -->
+<div class="page" style="page-break-after:avoid;">
+  <div class="page-header">
+    <span class="page-header-title">Timmermansgids · 150 begrippen NL/EN/DE</span>
+    <span class="page-header-num">27</span>
+  </div>
+  <div class="page-content closing">
+    <div class="closing-check">✓</div>
+    <div class="closing-title">Nu heb je het overzicht — ga bouwen.</div>
+    <p class="closing-p">Deze gids is je vertaler in de werkplaats. Als je een Engelse of Duitse term tegenkomt in een handleiding of webshop, heb je nu meteen het antwoord.</p>
+    <p class="closing-p">De plannen van Meester Mallen staan klaar. Gewoon openen, een mal kiezen en beginnen.</p>
+    <div class="closing-brand">Meester Mallen · 80 Plannen voor Werkplaatsmallen</div>
+  </div>
+  <div class="page-footer">Meester Mallen · Timmermansgids · 150 begrippen NL/EN/DE</div>
+</div>
+
+</body>
+</html>

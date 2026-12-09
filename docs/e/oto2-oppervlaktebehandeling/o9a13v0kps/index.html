@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Gids Oppervlaktebehandeling — Hout zonder fouten</title>
+<style>
+@page { size: A4; margin: 0; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; background: #F4EFE4; color: #16191C; font-size: 11pt; }
+
+.cover { page-break-after: always; background: #14181C; width: 210mm; height: 297mm; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 30mm 25mm; }
+.cover-brand { font-size: 9pt; letter-spacing: .18em; text-transform: uppercase; color: #FFC21A; margin-bottom: 32pt; font-family: 'Courier New', monospace; }
+.cover-border { border: 2px solid #FFC21A; padding: 24pt 32pt; width: 100%; }
+.cover-title { font-size: 26pt; font-weight: 900; color: #FFC21A; letter-spacing: .04em; text-transform: uppercase; line-height: 1.1; margin: 0 0 12pt; }
+.cover-sub { font-size: 12pt; color: #A8B2BA; font-style: italic; margin: 0 0 20pt; }
+.cover-divider { width: 60pt; height: 2px; background: #FFC21A; margin: 20pt auto; }
+.cover-desc { font-size: 10pt; color: #A8B2BA; line-height: 1.6; }
+
+.page { page-break-after: always; width: 210mm; min-height: 297mm; padding: 0; display: flex; flex-direction: column; }
+.page-last { page-break-after: avoid; }
+.page-header { background: #14181C; color: #FFC21A; padding: 8pt 14pt; display: flex; justify-content: space-between; align-items: center; flex-shrink: 0; }
+.page-header-title { font-size: 8pt; letter-spacing: .14em; text-transform: uppercase; font-family: 'Courier New', monospace; }
+.page-header-num { font-size: 8pt; font-family: 'Courier New', monospace; }
+.page-content { padding: 14pt 16pt; flex: 1; }
+.page-footer { text-align: center; font-size: 7.5pt; color: #7A838A; padding: 6pt 14pt 10pt; font-family: 'Courier New', monospace; border-top: 1px solid #E1D9C8; }
+
+h1 { font-size: 16pt; font-weight: 900; color: #14181C; margin: 0 0 12pt; }
+h2 { font-size: 13pt; font-weight: 700; color: #14181C; margin: 14pt 0 8pt; border-left: 4px solid #FFC21A; padding-left: 8pt; }
+h3 { font-size: 11pt; font-weight: 700; color: #14181C; margin: 10pt 0 5pt; }
+p { font-size: 10.5pt; line-height: 1.65; color: #333A42; margin: 0 0 8pt; }
+ul { margin: 0 0 10pt 0; padding-left: 18pt; }
+ul li { font-size: 10.5pt; line-height: 1.6; color: #333A42; margin-bottom: 4pt; }
+
+.info-box { background: #fff; border: 1px solid #E1D9C8; border-left: 4px solid #FFC21A; border-radius: 6pt; padding: 10pt 14pt; margin: 10pt 0; }
+.info-box-title { font-size: 8.5pt; font-weight: 700; text-transform: uppercase; letter-spacing: .1em; color: #FFC21A; margin: 0 0 5pt; font-family: 'Courier New', monospace; }
+.info-box p, .info-box ul { margin: 0; font-size: 10pt; }
+
+.tip-box { background: #EBF4FF; border: 1px solid #BDD8F5; border-left: 4px solid #5B9BFF; border-radius: 6pt; padding: 10pt 14pt; margin: 10pt 0; }
+.tip-box-title { font-size: 8.5pt; font-weight: 700; text-transform: uppercase; letter-spacing: .1em; color: #5B9BFF; margin: 0 0 5pt; font-family: 'Courier New', monospace; }
+.tip-box p { margin: 0; font-size: 10pt; }
+
+.warn-box { background: #FFF8E7; border: 1px solid #FFDC80; border-left: 4px solid #FFC21A; border-radius: 6pt; padding: 10pt 14pt; margin: 10pt 0; }
+.warn-box-title { font-size: 8.5pt; font-weight: 700; text-transform: uppercase; letter-spacing: .1em; color: #8A6900; margin: 0 0 5pt; font-family: 'Courier New', monospace; }
+.warn-box p { margin: 0; font-size: 10pt; }
+
+.method-card { background: #fff; border: 1px solid #E1D9C8; border-radius: 8pt; padding: 12pt 14pt; margin: 8pt 0; }
+.method-name { font-size: 13pt; font-weight: 700; color: #14181C; margin: 0 0 2pt; }
+.method-tags { display: flex; gap: 5pt; flex-wrap: wrap; margin: 4pt 0 8pt; }
+.tag { font-size: 7.5pt; padding: 2pt 6pt; border-radius: 3pt; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+.tag-easy { background: #D4F7E0; color: #0A6B2E; }
+.tag-mid { background: #FFF3CD; color: #8A6900; }
+.tag-hard { background: #FDECEA; color: #9B2020; }
+.tag-indoor { background: #E8EFF5; color: #2C4A66; }
+.tag-outdoor { background: #E8F5E9; color: #2E7D32; }
+.tag-fast { background: #F0E8FF; color: #5B2D8A; }
+
+.steps { counter-reset: step; list-style: none; padding: 0; margin: 0 0 10pt; }
+.steps li { counter-increment: step; padding: 7pt 10pt 7pt 38pt; position: relative; border-bottom: 1px solid #E1D9C8; font-size: 10.5pt; line-height: 1.6; color: #333A42; }
+.steps li:last-child { border-bottom: none; }
+.steps li::before { content: counter(step); position: absolute; left: 10pt; top: 7pt; background: #FFC21A; color: #14181C; font-size: 9pt; font-weight: 900; width: 20pt; height: 20pt; border-radius: 50%; text-align: center; line-height: 20pt; }
+
+.grit-row { display: flex; align-items: center; gap: 8pt; padding: 5pt 0; border-bottom: 1px solid #E1D9C8; }
+.grit-num { font-size: 11pt; font-weight: 700; color: #5B9BFF; width: 50pt; }
+.grit-desc { font-size: 10pt; color: #4A5259; flex: 1; }
+
+.closing { display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 50pt 30pt; flex: 1; }
+.closing-check { font-size: 48pt; margin-bottom: 16pt; }
+.closing-title { font-size: 20pt; font-weight: 900; color: #14181C; margin: 0 0 16pt; }
+.closing-p { font-size: 11pt; color: #4A5259; line-height: 1.65; max-width: 320pt; margin: 0 auto 10pt; }
+.closing-brand { margin-top: 28pt; font-size: 9pt; letter-spacing: .14em; text-transform: uppercase; color: #FFC21A; font-family: 'Courier New', monospace; }
+
+.section-label { font-size: 7.5pt; letter-spacing: .12em; text-transform: uppercase; color: #5B9BFF; font-family: 'Courier New', monospace; font-weight: 700; margin: 0 0 8pt; border-bottom: 1px solid #E1D9C8; padding-bottom: 4pt; }
+
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 10pt; }
+</style>
+</head>
+<body>
+
+<!-- COVER -->
+<div class="cover">
+  <div class="cover-brand">Meester Mallen · Gids Oppervlaktebehandeling</div>
+  <div class="cover-border">
+    <div class="cover-title">Gids<br>oppervlakte&shy;behandeling<br>van hout</div>
+    <div class="cover-sub">Van ruw hout naar een perfect oppervlak</div>
+    <div class="cover-divider"></div>
+    <div class="cover-desc">Schuren, beits, oliën, lakken, wax — stap voor stap.<br>Een praktische gids voor de thuiswerkplaats.</div>
+  </div>
+</div>
+
+<!-- PAGE 1: INLEIDING -->
+<div class="page">
+  <div class="page-header"><span class="page-header-title">Gids oppervlaktebehandeling</span><span class="page-header-num">1</span></div>
+  <div class="page-content">
+    <h1>Oppervlaktebehandeling is niet alleen esthetiek</h1>
+    <p>Hout zonder oppervlaktebehandeling neemt vocht op, trekt vlekken aan, krimpt en scheurt. De juiste behandeling beschermt het hele project en verlengt de levensduur met jaren of decennia.</p>
+    <p>Deze gids leidt je van het eerste schuurpapier tot het uiteindelijke glanzende of matte oppervlak — en helpt je de juiste aanpak te kiezen voor elk type project.</p>
+    <div class="info-box">
+      <div class="info-box-title">Wat deze gids bevat</div>
+      <ul>
+        <li>Schuren stap voor stap (korrel, techniek, fouten)</li>
+        <li>Overzicht van afwerkingen: oliën, lakken, wax, houtbeits</li>
+        <li>De juiste afwerking kiezen voor een specifiek project</li>
+        <li>Aanbrengen: technieken voor elke methode</li>
+        <li>Tussenschuren en meerlaagse afwerking</li>
+        <li>Veelvoorkomende fouten en hoe je ze herstelt</li>
+        <li>Veiligheid bij het werken met chemische middelen</li>
+      </ul>
+    </div>
+  </div>
+  <div class="page-footer">Meester Mallen · Gids oppervlaktebehandeling</div>
+</div>
+
+<!-- PAGE 2: SCHUREN — KORRELGROOTTE -->
+<div class="page">
+  <div class="page-header"><span class="page-header-title">Gids oppervlaktebehandeling · Schuren</span><span class="page-header-num">2</span></div>
+  <div class="page-content">
+    <h1>Schuren — de basis van alles</h1>
+    <p>Zonder goed schuren ontstaat er geen goed oppervlak. Lak of olie accentueert elke kras en oneffenheid — ze verbergen die niet.</p>
+    <h2>Korrelschaal</h2>
+    <div class="grit-row"><span class="grit-num">P60–P80</span><span class="grit-desc">Grof — verwijdert materiaal, egaliseert oneffenheden, herstelt fouten. Altijd zichtbare sporen.</span></div>
+    <div class="grit-row"><span class="grit-num">P100–P120</span><span class="grit-desc">Middel — standaard start voor afgewerkte vlakken. Verwijdert de sporen van het grove schuren.</span></div>
+    <div class="grit-row"><span class="grit-num">P150</span><span class="grit-desc">Fijn — standaard eindpunt voor oliën en houtbeits. Glad oppervlak zonder zichtbare strepen.</span></div>
+    <div class="grit-row"><span class="grit-num">P180</span><span class="grit-desc">Zeer fijn — voor lakken en houtsoorten met een uitgesproken nerf (walnoot, kers).</span></div>
+    <div class="grit-row"><span class="grit-num">P220–P240</span><span class="grit-desc">Ultrafijn — tussenschuren tussen lagen lak of hardwaxolie.</span></div>
+    <div class="grit-row" style="border:none;"><span class="grit-num">P320+</span><span class="grit-desc">Polijsten — eindafwerking van lakken. Standaard niet gebruikt voor oliën.</span></div>
+    <div class="tip-box">
+      <div class="tip-box-title">Basisregel</div>
+      <p>Sla nooit meer dan één korrelstap over (P80 → P120 → P180). Van P80 direct naar P180 werkt niet — de grove krassen van P80 verberg je alleen, en de lak maakt ze daarna zichtbaar.</p>
+    </div>
+  </div>
+  <div class="page-footer">Meester Mallen · Gids oppervlaktebehandeling</div>
+</div>
+
+<!-- PAGE 3: SCHUURTECHNIEK -->
+<div class="page">
+  <div class="page-header"><span class="page-header-title">Gids oppervlaktebehandeling · Schuurtechniek</span><span class="page-header-num">3</span></div>
+  <div class="page-content">
+    <h1>Schuurtechniek</h1>
+    <h2>Handmatig schuren</h2>
+    <p>Schuur altijd in de richting van de houtnerf. Schuur alleen bij P80–P100 dwars op de nerf voor snel egaliseren, ga daarna meteen terug naar schuren in de richting van de nerf. Gebruik een schuurblok — een stukje kurk of kunststof onder het schuurpapier voorkomt ongelijkmatige druk van je vingers.</p>
+    <h2>Excentrische schuurmachine (ROS)</h2>
+    <p>De beste keuze voor grote oppervlakken. De machine voorkomt zelf een vast patroon — beweeg hem langzaam over het oppervlak zonder druk uit te oefenen. Hoe langzamer de beweging, hoe beter het resultaat. Rond P150 of P180 altijd handmatig af in de richting van de nerf.</p>
+    <div class="info-box">
+      <div class="info-box-title">Werkwijze stap voor stap</div>
+      <ol style="margin:0;padding-left:16pt;font-size:10pt;line-height:1.7;">
+        <li>Begin met P100 of P120 (voor nieuw bewerkt hout)</li>
+        <li>Ga over op P150 in de richting van de nerf</li>
+        <li>Veeg af met een doek (verwijder het stof)</li>
+        <li>Bevochtig met een spons — het hout "zwelt op" (de vezels gaan open)</li>
+        <li>Schuur na het drogen licht met P180 in de richting van de nerf</li>
+        <li>Veeg af met een schone doek of perslucht</li>
+        <li>Breng de eerste laag afwerking aan</li>
+      </ol>
+    </div>
+    <div class="warn-box">
+      <div class="warn-box-title">Let op — opzwellen van het hout</div>
+      <p>Na het bevochtigen met een spons moet het hout VOLLEDIG drogen (min. 1 uur) voordat je de afwerking aanbrengt. Vochtig hout onder de lak = gegarandeerde problemen.</p>
+    </div>
+  </div>
+  <div class="page-footer">Meester Mallen · Gids oppervlaktebehandeling</div>
+</div>
+
+<!-- PAGE 4: OLIËN -->
+<div class="page">
+  <div class="page-header"><span class="page-header-title">Gids oppervlaktebehandeling · Oliën</span><span class="page-header-num">4</span></div>
+  <div class="page-content">
+    <h1>Olieafwerkingen</h1>
+    <div class="method-card">
+      <div class="method-name">Lijnolie (ruw en gekookt)</div>
+      <div class="method-tags"><span class="tag tag-easy">Makkelijk</span><span class="tag tag-indoor">Binnen</span></div>
+      <p>De meest natuurlijke variant. Dringt diep in het hout door en accentueert de natuurlijke nerf. Ruwe olie droogt zeer langzaam (dagen). Gekookte olie droogt binnen 24 uur. Resultaat: mat natuurlijk uiterlijk.</p>
+      <p><strong>Aanbrengen:</strong> met een doek of kwast aanbrengen, 15–20 minuten laten intrekken, overtollige olie afvegen. 3–5× herhalen met droogtijd tussen de lagen.</p>
+    </div>
+    <div class="method-card">
+      <div class="method-name">Hardwaxolie (Osmo, Rubio, Bona)</div>
+      <div class="method-tags"><span class="tag tag-mid">Gemiddeld</span><span class="tag tag-indoor">Binnen</span></div>
+      <p>Combineert het indringen van olie met de bescherming van wax. Bestand tegen water en vlekken, makkelijk te herstellen. Standaard voor vloeren en meubels. Duur, maar gaat jaren mee.</p>
+      <p><strong>Aanbrengen:</strong> dunne laag met een doek in de richting van de nerf, overtollige olie binnen 30 minuten afvegen. Na 24 uur een tweede laag of tussenschuren met P220.</p>
+    </div>
+    <div class="method-card">
+      <div class="method-name">Teakolie en oliën voor buiten</div>
+      <div class="method-tags"><span class="tag tag-easy">Makkelijk</span><span class="tag tag-outdoor">Buiten</span></div>
+      <p>Speciaal samengesteld voor gebruik buiten — terrassen, tuinmeubels. Bevat uv-filters. Eenvoudig aan te brengen, maar vereist jaarlijkse vernieuwing.</p>
+    </div>
+    <div class="warn-box">
+      <div class="warn-box-title">Veiligheid — oliedoeken</div>
+      <p>Doeken met olie kunnen spontaan ontbranden! Leg ze na gebruik plat uit of doe ze in een bak met water. Bewaar ze nooit verfrommeld in een afgesloten bak.</p>
+    </div>
+  </div>
+  <div class="page-footer">Meester Mallen · Gids oppervlaktebehandeling</div>
+</div>
+
+<!-- PAGE 5: LAKKEN -->
+<div class="page">
+  <div class="page-header"><span class="page-header-title">Gids oppervlaktebehandeling · Lakken</span><span class="page-header-num">5</span></div>
+  <div class="page-content">
+    <h1>Lakken en transparante coatings</h1>
+    <div class="method-card">
+      <div class="method-name">Watergedragen lak (acryl)</div>
+      <div class="method-tags"><span class="tag tag-easy">Makkelijk</span><span class="tag tag-fast">Snel drogend</span><span class="tag tag-indoor">Binnen</span></div>
+      <p>Snel drogend (1–2 uur), weinig geur, makkelijk schoon te maken. Geeft niet zo'n diepe glans als klassieke lakken. Ideaal voor beginners en meubels voor binnen.</p>
+      <p><strong>Aanbrengen:</strong> met een kwast of roller. Licht tussenschuren (P220) na elke laag. Min. 3 lagen voor een duurzaam oppervlak.</p>
+    </div>
+    <div class="method-card">
+      <div class="method-name">Polyurethaanlak (PU)</div>
+      <div class="method-tags"><span class="tag tag-mid">Gemiddeld</span><span class="tag tag-indoor">Binnen</span><span class="tag tag-outdoor">Buiten</span></div>
+      <p>De meest slijtvaste afwerklaag. Hard, chemisch bestand, lange levensduur. Geur, langere droogtijd (4–8 uur), ventilatie nodig. Voor vloeren, keukenbladen, werkbladen.</p>
+      <p><strong>Aanbrengen:</strong> kwast of spuit. Tussenschuren met P220 na elke laag. Minimaal 2–3 lagen.</p>
+    </div>
+    <div class="method-card">
+      <div class="method-name">Schellak (French polish)</div>
+      <div class="method-tags"><span class="tag tag-hard">Veeleisend</span><span class="tag tag-indoor">Alleen binnen</span></div>
+      <p>Natuurlijke hars. Prachtige diepe glans, maar gevoelig voor water en alcohol. Voor decoratieve stukken en restauratie. Wordt met een speciale tampon in cirkelvormige bewegingen aangebracht.</p>
+    </div>
+    <div class="tip-box">
+      <div class="tip-box-title">Kwast of spuit?</div>
+      <p>Voor de thuiswerkplaats: een kwalitatieve synthetische kwast volstaat voor 90% van het werk. Een spuit geeft een gelijkmatiger resultaat, maar vereist meer voorbereiding (afplakken) en oefening.</p>
+    </div>
+  </div>
+  <div class="page-footer">Meester Mallen · Gids oppervlaktebehandeling</div>
+</div>
+
+<!-- PAGE 6: WAX, HOUTBEITSEN, BEITS -->
+<div class="page">
+  <div class="page-header"><span class="page-header-title">Gids oppervlaktebehandeling · Wax, houtbeits</span><span class="page-header-num">6</span></div>
+  <div class="page-content">
+    <div class="section-label">Overige afwerkingen</div>
+    <div class="method-card">
+      <div class="method-name">Waxen (bijenwas, carnaubawas)</div>
+      <div class="method-tags"><span class="tag tag-easy">Makkelijk</span><span class="tag tag-indoor">Binnen</span></div>
+      <p>Natuurlijke bescherming, mooie matte glans. Geschikt voor glijvlakken van mallen (geleidingsrails, sledes). Voor decoratieve stukken. Lage weerstand tegen vocht en temperatuur — niet geschikt voor keukenbladen.</p>
+      <p><strong>Aanbrengen:</strong> met een doek in de richting van de nerf inwrijven, 10–15 minuten laten intrekken, oppoetsen met een schone doek.</p>
+    </div>
+    <div class="method-card">
+      <div class="method-name">Houtbeits (gepigmenteerd of transparant)</div>
+      <div class="method-tags"><span class="tag tag-easy">Makkelijk</span><span class="tag tag-outdoor">Buiten en binnen</span></div>
+      <p>Dringt in het hout door en laat pigment achter — behoudt de nerf, voegt een tint toe. Voor gebruik buiten en binnen. De eenvoudigste manier om de kleur te veranderen zonder de nerf te verbergen.</p>
+      <p><strong>Aanbrengen:</strong> kwast of spons. Veeg overtollige beits altijd af — vlekken aan het eind van de streek zien er lelijk uit.</p>
+    </div>
+    <div class="method-card">
+      <div class="method-name">Beits (op waterbasis of alcoholbasis)</div>
+      <div class="method-tags"><span class="tag tag-mid">Gemiddeld</span><span class="tag tag-indoor">Binnen</span></div>
+      <p>Kleurt hout zonder de nerf te verbergen. Beits op waterbasis laat de vezels opzwellen — schuur met P220 na het drogen. Beits op alcoholbasis droogt snel, minder opzwellen. Breng na het beitsen altijd een beschermende laag aan (lak of olie).</p>
+    </div>
+    <div class="info-box">
+      <div class="info-box-title">Combinaties van afwerkingen</div>
+      <p>Beits + lak = kleur met maximale bescherming.<br>
+      Beits + olie = kleur met een natuurlijk uiterlijk.<br>
+      Olie + wax = maximale natuurlijkheid, minimale bescherming.<br>
+      PU-lak = maximale bescherming, minder natuurlijkheid.</p>
+    </div>
+  </div>
+  <div class="page-footer">Meester Mallen · Gids oppervlaktebehandeling</div>
+</div>
+
+<!-- PAGE 7: KEUZE PER PROJECT -->
+<div class="page">
+  <div class="page-header"><span class="page-header-title">Gids oppervlaktebehandeling · Keuze</span><span class="page-header-num">7</span></div>
+  <div class="page-content">
+    <h1>Welke afwerking kies je voor jouw project?</h1>
+    <div class="info-box">
+      <div class="info-box-title">Keukenblad / werkblad</div>
+      <p>→ <strong>Hardwaxolie</strong> (Osmo 3032) of <strong>PU-lak</strong>. Vereist weerstand tegen water, hitte en vlekken. Olie is makkelijker te herstellen (extra laag aanbrengen); lak gaat langer mee.</p>
+    </div>
+    <div class="info-box">
+      <div class="info-box-title">Meubels voor binnen</div>
+      <p>→ <strong>Lijnolie</strong> of <strong>hardwaxolie</strong> voor een natuurlijk uiterlijk. <strong>Acryllak</strong> voor meer bescherming. Voor donker hout (walnoot) — olie alleen is genoeg.</p>
+    </div>
+    <div class="info-box">
+      <div class="info-box-title">Tuinmeubels / onderdelen voor buiten</div>
+      <p>→ <strong>Teakolie</strong> of <strong>houtbeits met uv-filter</strong>. Elk jaar of om de twee jaar vernieuwen. Zonder beschermlaag vergrijst hout buiten binnen 1–2 jaar.</p>
+    </div>
+    <div class="info-box">
+      <div class="info-box-title">Mallen en gereedschap in de werkplaats</div>
+      <p>→ <strong>Wax</strong> op glijvlakken (sledes, geleidingsrails). <strong>Lijnolie</strong> op handgrepen en knoppen. Mallen voor precisie hebben geen mooi oppervlak nodig — ze moeten glijden.</p>
+    </div>
+    <div class="info-box">
+      <div class="info-box-title">Houten speelgoed en kinderspullen</div>
+      <p>→ <strong>ALLEEN niet-giftige afwerkingen</strong> — lijnolie, bijenwas of gecertificeerde kinderoliën. Geen lakken met oplosmiddelen.</p>
+    </div>
+    <div class="info-box">
+      <div class="info-box-title">Decoratieve stukken</div>
+      <p>→ Beits + lak voor kleur en bescherming. Of schellak voor maximale diepte. Het hangt af van je voorkeur — mat of glanzend?</p>
+    </div>
+  </div>
+  <div class="page-footer">Meester Mallen · Gids oppervlaktebehandeling</div>
+</div>
+
+<!-- PAGE 8: FOUTEN -->
+<div class="page">
+  <div class="page-header"><span class="page-header-title">Gids oppervlaktebehandeling · Fouten en herstel</span><span class="page-header-num">8</span></div>
+  <div class="page-content">
+    <h1>Veelvoorkomende fouten en hoe je ze herstelt</h1>
+    <h2>Problemen met lak</h2>
+    <div class="method-card" style="margin-bottom:8pt;">
+      <div class="method-name" style="font-size:11pt;">Luchtbellen in de lak</div>
+      <p style="margin:0;font-size:10pt;color:#4A5259;"><strong>Oorzaak:</strong> Te snel aangebracht of de lak is te hard geroerd.<br><strong>Herstel:</strong> Na het drogen licht schuren met P320, nieuwe laag langzamer en met minder druk aanbrengen.</p>
+    </div>
+    <div class="method-card" style="margin-bottom:8pt;">
+      <div class="method-name" style="font-size:11pt;">Stof in de lak</div>
+      <p style="margin:0;font-size:10pt;color:#4A5259;"><strong>Oorzaak:</strong> De werkplaats was niet schoon genoeg. Stof bezonk terwijl de lak droogde.<br><strong>Herstel:</strong> Na het drogen licht schuren met P320–P400, nieuwe laag in een schonere ruimte of buiten.</p>
+    </div>
+    <div class="method-card" style="margin-bottom:8pt;">
+      <div class="method-name" style="font-size:11pt;">De lak laat los</div>
+      <p style="margin:0;font-size:10pt;color:#4A5259;"><strong>Oorzaak:</strong> Het hout was niet droog of was vervuild (vet, olie van de handen).<br><strong>Herstel:</strong> Terugschuren tot kaal hout, ontvetten met aceton, opnieuw aanbrengen.</p>
+    </div>
+    <h2>Problemen met olie</h2>
+    <div class="method-card" style="margin-bottom:8pt;">
+      <div class="method-name" style="font-size:11pt;">De olie droogt niet / blijft kleverig</div>
+      <p style="margin:0;font-size:10pt;color:#4A5259;"><strong>Oorzaak:</strong> Te dikke laag, lage temperatuur of een overschot aan olie op het oppervlak.<br><strong>Herstel:</strong> Veeg het overschot af met een doek bevochtigd met terpentine, laat drogen.</p>
+    </div>
+    <div class="tip-box" style="margin-top:12pt;">
+      <div class="tip-box-title">Algemene regel</div>
+      <p>90% van de problemen met oppervlaktebehandeling wordt veroorzaakt door: vies of vochtig hout, een te dikke laag of onvoldoende voorbereiding door schuren. Controleer deze drie dingen en je resultaten verbeteren dramatisch.</p>
+    </div>
+  </div>
+  <div class="page-footer">Meester Mallen · Gids oppervlaktebehandeling</div>
+</div>
+
+<!-- PAGE 9: LAGEN EN TUSSENSCHUREN -->
+<div class="page">
+  <div class="page-header"><span class="page-header-title">Gids oppervlaktebehandeling · Lagen</span><span class="page-header-num">9</span></div>
+  <div class="page-content">
+    <h1>Meerlaagse afwerking — zo doe je het</h1>
+    <p>Eén laag is nooit genoeg voor volledige bescherming. Elke laag is dun — meer lagen = sterkere bescherming en een dieper resultaat.</p>
+    <h2>Tussenschuren</h2>
+    <p>Tussen elke laag lak of hardolie is licht tussenschuren nodig. Doel: stofkorrels, luchtbellen en oneffenheden van het aanbrengen verwijderen — niet de laag eraf halen.</p>
+    <div class="info-box">
+      <div class="info-box-title">Tussenschuren — korrel</div>
+      <p>Watergedragen lak: P220 of P240<br>
+      PU-lak: P220–P320<br>
+      Hardwaxolie: P220–P280<br>
+      Natuurlijke olie: tussenschuren is niet nodig</p>
+    </div>
+    <h2>Typische werkwijze voor meubels (lak)</h2>
+    <ol class="steps">
+      <li>Schuren tot P150, bevochtigen met een spons, laten drogen, P180</li>
+      <li>1e laag lak — verdund met 10% water of terpentine (afhankelijk van het type)</li>
+      <li>Laten drogen (volgens de fabrikant), P220 — licht, zonder druk</li>
+      <li>2e laag lak — normale consistentie</li>
+      <li>Laten drogen, tussenschuren met P240</li>
+      <li>3e laag lak — laatste, dunne laag</li>
+      <li>Na volledig drogen (24–48 uur): P320 of een dunne laag wax voor de laatste glans</li>
+    </ol>
+    <div class="tip-box">
+      <div class="tip-box-title">Verdunnen van de eerste laag</div>
+      <p>Een verdunde eerste laag dringt beter in het hout door en werkt als basis. Een dunne laag = minder bellen, betere hechting voor de volgende lagen.</p>
+    </div>
+  </div>
+  <div class="page-footer">Meester Mallen · Gids oppervlaktebehandeling</div>
+</div>
+
+<!-- PAGE 10: VEILIGHEID + SLOT -->
+<div class="page">
+  <div class="page-header"><span class="page-header-title">Gids oppervlaktebehandeling · Veiligheid</span><span class="page-header-num">10</span></div>
+  <div class="page-content">
+    <h1>Veiligheid bij het werken met chemicaliën</h1>
+    <div class="warn-box">
+      <div class="warn-box-title">Oliedoeken — brandgevaar</div>
+      <p>Doeken die in olie of hardwaxolie zijn gedrenkt, kunnen spontaan ontbranden als ze verfrommeld liggen. Altijd: leg ze plat uit of doe ze verfrommeld in een bak met water en deksel. Na het drogen kun je ze veilig weggooien.</p>
+    </div>
+    <div class="warn-box">
+      <div class="warn-box-title">Lakken en oplosmiddelen</div>
+      <p>Werk in een goed geventileerde ruimte. Gebruik een beschermend masker met filter voor organische dampen. Geen open vuur in de buurt.</p>
+    </div>
+    <div class="info-box" style="margin-top:14pt;">
+      <div class="info-box-title">Basisset voor oppervlaktebehandeling</div>
+      <p>• Schuurpapier P120, P150, P180, P220<br>
+      • Schuurblok<br>
+      • Schone katoenen doeken (geen synthetische)<br>
+      • Kwalitatieve synthetische kwast (de kwaliteit zit in de prijs)<br>
+      • Hardwaxolie of lijnolie<br>
+      • Acryllak voor universeel werk<br>
+      • Wax voor de glijvlakken van mallen</p>
+    </div>
+    <div class="closing" style="padding:20pt 0 0;">
+      <div class="closing-check">✓</div>
+      <div class="closing-title">Nu weet je wat je moet doen.</div>
+      <p class="closing-p">De juiste oppervlaktebehandeling maakt van een gemiddeld project een project waar je trots op bent. De plannen van Meester Mallen vertellen je altijd welke afwerking we aanbevelen.</p>
+      <div class="closing-brand">Meester Mallen · 80 plannen voor werkplaatsmallen</div>
+    </div>
+  </div>
+  <div class="page-footer">Meester Mallen · Gids oppervlaktebehandeling</div>
+</div>
+
+</body>
+</html>

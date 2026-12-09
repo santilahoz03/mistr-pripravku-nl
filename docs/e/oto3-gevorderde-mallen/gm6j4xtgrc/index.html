@@ -1,0 +1,1092 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gevorderde Mallen — 25 plannen voor professionele resultaten</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&display=swap');
+
+  :root {
+    --dark: #14181C;
+    --gold: #FFC21A;
+    --blue: #5B9BFF;
+    --paper: #F4EFE4;
+    --mid: #2A3240;
+    --light-text: #C8D0DC;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Montserrat', Arial, sans-serif;
+    background: #fff;
+    color: var(--dark);
+    font-size: 11pt;
+    line-height: 1.5;
+  }
+
+  @page {
+    size: 210mm 297mm;
+    margin: 0;
+  }
+
+  .page {
+    width: 210mm;
+    min-height: 297mm;
+    page-break-after: always;
+    position: relative;
+    overflow: hidden;
+  }
+  .page:last-child { page-break-after: auto; }
+
+  /* ===== COVER ===== */
+  .cover {
+    background: var(--dark);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20mm;
+    text-align: center;
+  }
+  .cover-badge {
+    background: var(--gold);
+    color: var(--dark);
+    font-size: 8pt;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    padding: 5px 16px;
+    border-radius: 20px;
+    margin-bottom: 12mm;
+  }
+  .cover-title {
+    font-size: 36pt;
+    font-weight: 900;
+    line-height: 1.1;
+    color: white;
+    margin-bottom: 6mm;
+  }
+  .cover-title span { color: var(--gold); }
+  .cover-subtitle {
+    font-size: 13pt;
+    color: var(--light-text);
+    margin-bottom: 14mm;
+    max-width: 130mm;
+    line-height: 1.6;
+  }
+  .cover-count {
+    display: flex;
+    align-items: center;
+    gap: 10mm;
+    margin-bottom: 14mm;
+  }
+  .count-box {
+    background: var(--mid);
+    border: 2px solid var(--gold);
+    border-radius: 10px;
+    padding: 8px 18px;
+    text-align: center;
+  }
+  .count-box .num {
+    font-size: 26pt;
+    font-weight: 900;
+    color: var(--gold);
+    display: block;
+    line-height: 1;
+  }
+  .count-box .lbl {
+    font-size: 7.5pt;
+    color: var(--light-text);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+  .cover-border {
+    position: absolute;
+    top: 10mm; left: 10mm; right: 10mm; bottom: 10mm;
+    border: 2px solid rgba(255,194,26,0.25);
+    border-radius: 8px;
+    pointer-events: none;
+  }
+  .cover-footer {
+    position: absolute;
+    bottom: 14mm;
+    font-size: 8pt;
+    color: rgba(200,208,220,0.5);
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+
+  /* ===== INTRO PAGE ===== */
+  .intro-page {
+    background: var(--paper);
+    padding: 18mm 18mm 14mm;
+    display: flex;
+    flex-direction: column;
+  }
+  .page-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 2px solid var(--gold);
+    padding-bottom: 5mm;
+    margin-bottom: 10mm;
+  }
+  .page-header .brand {
+    font-size: 9pt;
+    font-weight: 800;
+    color: var(--dark);
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+  }
+  .page-header .doc-title {
+    font-size: 8pt;
+    color: #666;
+    font-style: italic;
+  }
+  .intro-h1 {
+    font-size: 22pt;
+    font-weight: 900;
+    color: var(--dark);
+    margin-bottom: 7mm;
+    line-height: 1.2;
+  }
+  .intro-h1 span { color: var(--blue); }
+  .intro-lead {
+    font-size: 11.5pt;
+    line-height: 1.65;
+    color: #333;
+    margin-bottom: 8mm;
+  }
+  .intro-box {
+    background: var(--dark);
+    color: white;
+    border-radius: 8px;
+    padding: 7mm 10mm;
+    margin-bottom: 8mm;
+  }
+  .intro-box p {
+    font-size: 10.5pt;
+    line-height: 1.6;
+    color: var(--light-text);
+  }
+  .intro-box p strong { color: var(--gold); }
+  .toc-title {
+    font-size: 11pt;
+    font-weight: 800;
+    color: var(--dark);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 5mm;
+  }
+  .toc-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2mm 6mm;
+  }
+  .toc-item {
+    font-size: 9pt;
+    color: #333;
+    display: flex;
+    align-items: center;
+    gap: 3mm;
+  }
+  .toc-num {
+    background: var(--gold);
+    color: var(--dark);
+    font-weight: 800;
+    font-size: 7.5pt;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  /* ===== JIGS PAGES ===== */
+  .jigs-page {
+    background: white;
+    padding: 14mm 16mm;
+  }
+  .jigs-page-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1.5px solid var(--gold);
+    padding-bottom: 3mm;
+    margin-bottom: 7mm;
+  }
+  .jigs-page-header .brand { font-size: 8pt; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase; color: var(--dark); }
+  .jigs-page-header .pn { font-size: 8pt; color: #999; }
+
+  .section-label {
+    font-size: 7.5pt;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--gold);
+    margin-bottom: 5mm;
+  }
+
+  .jig-card {
+    background: var(--paper);
+    border-left: 4px solid var(--gold);
+    border-radius: 0 8px 8px 0;
+    padding: 5mm 7mm;
+    margin-bottom: 5mm;
+  }
+  .jig-card.blue-accent { border-left-color: var(--blue); }
+  .jig-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 4mm;
+    margin-bottom: 3mm;
+  }
+  .jig-num {
+    background: var(--dark);
+    color: var(--gold);
+    font-weight: 900;
+    font-size: 10pt;
+    min-width: 26px;
+    height: 26px;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+  .jig-num.blue-bg { background: var(--blue); color: white; }
+  .jig-name {
+    font-size: 12pt;
+    font-weight: 800;
+    color: var(--dark);
+    line-height: 1.2;
+  }
+  .jig-name .en {
+    font-size: 8.5pt;
+    font-weight: 400;
+    color: #888;
+    display: block;
+    margin-top: 1px;
+  }
+  .jig-body {
+    font-size: 9.5pt;
+    color: #444;
+    line-height: 1.55;
+    margin-left: 30mm;
+  }
+  .jig-tags {
+    display: flex;
+    gap: 2mm;
+    flex-wrap: wrap;
+    margin-top: 2.5mm;
+    margin-left: 30mm;
+  }
+  .tag {
+    font-size: 7.5pt;
+    padding: 2px 7px;
+    border-radius: 10px;
+    font-weight: 700;
+  }
+  .tag-skill { background: rgba(255,194,26,0.15); color: #7a5a00; }
+  .tag-tool { background: rgba(91,155,255,0.15); color: #1a4a99; }
+  .tag-time { background: rgba(20,24,28,0.08); color: #333; }
+  .tag-diff-adv { background: rgba(255,80,80,0.12); color: #a00; }
+  .tag-diff-int { background: rgba(255,160,0,0.15); color: #7a3d00; }
+
+  /* ===== SPECS PAGE ===== */
+  .specs-page {
+    background: var(--dark);
+    color: white;
+    padding: 16mm 18mm;
+  }
+  .specs-page .page-header .brand { color: white; }
+  .specs-page .page-header { border-bottom-color: rgba(255,194,26,0.4); }
+  .specs-page .page-header .doc-title { color: rgba(200,208,220,0.6); }
+  .specs-h1 {
+    font-size: 20pt;
+    font-weight: 900;
+    color: white;
+    margin-bottom: 2mm;
+    line-height: 1.2;
+  }
+  .specs-h1 span { color: var(--gold); }
+  .specs-lead { font-size: 10pt; color: var(--light-text); margin-bottom: 8mm; line-height: 1.5; }
+  .specs-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5mm;
+    margin-bottom: 8mm;
+  }
+  .spec-block {
+    background: var(--mid);
+    border: 1px solid rgba(255,194,26,0.2);
+    border-radius: 8px;
+    padding: 5mm 6mm;
+  }
+  .spec-block h3 {
+    font-size: 9pt;
+    font-weight: 800;
+    color: var(--gold);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 3mm;
+  }
+  .spec-block ul {
+    list-style: none;
+    padding: 0;
+  }
+  .spec-block ul li {
+    font-size: 9pt;
+    color: var(--light-text);
+    padding: 1.5mm 0;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 3mm;
+  }
+  .spec-block ul li:last-child { border-bottom: none; }
+  .spec-block ul li span { color: white; font-weight: 600; font-size: 9pt; text-align: right; }
+  .materials-title {
+    font-size: 11pt;
+    font-weight: 800;
+    color: var(--gold);
+    margin-bottom: 4mm;
+  }
+  .materials-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 3mm;
+  }
+  .mat-item {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 6px;
+    padding: 3mm 4mm;
+    font-size: 8.5pt;
+    color: var(--light-text);
+    text-align: center;
+  }
+  .mat-item strong { display: block; color: white; font-size: 9.5pt; margin-bottom: 1mm; }
+
+  /* ===== SAFETY / TIPS PAGE ===== */
+  .tips-page {
+    background: var(--paper);
+    padding: 16mm 18mm;
+  }
+  .tips-h1 {
+    font-size: 19pt;
+    font-weight: 900;
+    color: var(--dark);
+    margin-bottom: 2mm;
+    line-height: 1.2;
+  }
+  .tips-h1 span { color: var(--blue); }
+  .tips-lead { font-size: 10pt; color: #555; margin-bottom: 7mm; line-height: 1.5; }
+  .tips-cols {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5mm;
+  }
+  .tip-block {
+    background: white;
+    border-radius: 8px;
+    padding: 5mm 6mm;
+    border-top: 3px solid var(--blue);
+  }
+  .tip-block h3 {
+    font-size: 10pt;
+    font-weight: 800;
+    color: var(--dark);
+    margin-bottom: 3mm;
+  }
+  .tip-block ul {
+    list-style: none;
+    padding: 0;
+  }
+  .tip-block ul li {
+    font-size: 9pt;
+    color: #444;
+    padding: 1.5mm 0;
+    padding-left: 4mm;
+    border-bottom: 1px solid rgba(0,0,0,0.05);
+    position: relative;
+    line-height: 1.4;
+  }
+  .tip-block ul li:last-child { border-bottom: none; }
+  .tip-block ul li::before {
+    content: '→';
+    position: absolute;
+    left: 0;
+    color: var(--blue);
+    font-weight: 700;
+    font-size: 8pt;
+  }
+  .warning-box {
+    background: rgba(255,194,26,0.12);
+    border: 2px solid var(--gold);
+    border-radius: 8px;
+    padding: 5mm 7mm;
+    margin-top: 6mm;
+  }
+  .warning-box h3 {
+    font-size: 10pt;
+    font-weight: 800;
+    color: #7a5a00;
+    margin-bottom: 3mm;
+  }
+  .warning-box p { font-size: 9.5pt; color: #555; line-height: 1.55; }
+
+  /* ===== CLOSING PAGE ===== */
+  .closing-page {
+    background: var(--dark);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20mm;
+    text-align: center;
+  }
+  .closing-icon {
+    font-size: 48pt;
+    margin-bottom: 8mm;
+  }
+  .closing-h1 {
+    font-size: 24pt;
+    font-weight: 900;
+    color: white;
+    margin-bottom: 5mm;
+    line-height: 1.2;
+  }
+  .closing-h1 span { color: var(--gold); }
+  .closing-p {
+    font-size: 11pt;
+    color: var(--light-text);
+    max-width: 130mm;
+    line-height: 1.65;
+    margin-bottom: 10mm;
+  }
+  .closing-steps {
+    display: flex;
+    gap: 7mm;
+    margin-bottom: 12mm;
+  }
+  .closing-step {
+    background: var(--mid);
+    border: 2px solid rgba(255,194,26,0.3);
+    border-radius: 10px;
+    padding: 6mm 8mm;
+    text-align: center;
+    max-width: 50mm;
+  }
+  .closing-step .step-num {
+    font-size: 20pt;
+    font-weight: 900;
+    color: var(--gold);
+    display: block;
+    margin-bottom: 2mm;
+  }
+  .closing-step p { font-size: 8.5pt; color: var(--light-text); line-height: 1.4; }
+  .closing-footer {
+    font-size: 8pt;
+    color: rgba(200,208,220,0.4);
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+  }
+  .closing-border {
+    position: absolute;
+    top: 10mm; left: 10mm; right: 10mm; bottom: 10mm;
+    border: 2px solid rgba(255,194,26,0.2);
+    border-radius: 8px;
+    pointer-events: none;
+  }
+</style>
+</head>
+<body>
+
+<!-- PAGE 1: COVER -->
+<div class="page cover">
+  <div class="cover-border"></div>
+  <div class="cover-badge">Meester Mallen — Gevorderde serie</div>
+  <h1 class="cover-title">Gevorderde<br><span>mallen</span></h1>
+  <p class="cover-subtitle">25 professionele plannen voor complexe verbindingen, nauwkeurig frezen en efficiënte meubelmakerij</p>
+  <div class="cover-count">
+    <div class="count-box">
+      <span class="num">25</span>
+      <span class="lbl">Malplannen</span>
+    </div>
+    <div class="count-box">
+      <span class="num">5</span>
+      <span class="lbl">Categorieën</span>
+    </div>
+    <div class="count-box">
+      <span class="num">↑</span>
+      <span class="lbl">Niveau: Gevorderd</span>
+    </div>
+  </div>
+  <p class="cover-footer">Meester Mallen · Gevorderde serie · 2026</p>
+</div>
+
+<!-- PAGE 2: INTRO + TOC -->
+<div class="page intro-page">
+  <div class="page-header">
+    <span class="brand">Meester Mallen</span>
+    <span class="doc-title">Gevorderde mallen — 25 plannen</span>
+  </div>
+  <h1 class="intro-h1">Van basis naar <span>meesterschap</span></h1>
+  <p class="intro-lead">Deze gids is bedoeld voor houtbewerkers die de basismallen beheersen en hun werk naar een professioneel niveau willen tillen. Elk van de 25 plannen lost een concrete uitdaging op — van complexe verbindingen tot nauwkeurig frezen en speciale technieken.</p>
+  <div class="intro-box">
+    <p>De mallen in dit compendium zijn <strong>in de praktijk getest</strong>. Elk plan bevat een beschrijving van de functie, een materiaallijst, aanbevolen gereedschap en typisch gebruik. <strong>Het zijn geen eenmalige projecten</strong> — het is een investering in gereedschap dat je jarenlang gebruikt.</p>
+  </div>
+  <p class="toc-title">Inhoud — 25 mallen in 5 categorieën</p>
+  <div class="toc-grid">
+    <div class="toc-item"><span class="toc-num">1</span> Zwaluwstaartmal</div>
+    <div class="toc-item"><span class="toc-num">2</span> Vingerlasmal</div>
+    <div class="toc-item"><span class="toc-num">3</span> Pen-en-gatmal</div>
+    <div class="toc-item"><span class="toc-num">4</span> Slede voor tafelzaag</div>
+    <div class="toc-item"><span class="toc-num">5</span> Verstekslede</div>
+    <div class="toc-item"><span class="toc-num">6</span> Kegelsnijmal</div>
+    <div class="toc-item"><span class="toc-num">7</span> Wigverbindingsmal</div>
+    <div class="toc-item"><span class="toc-num">8</span> Geleidingsrail voor handfrees</div>
+    <div class="toc-item"><span class="toc-num">9</span> Mal voor cirkels frezen</div>
+    <div class="toc-item"><span class="toc-num">10</span> Mal voor scharniersparingen</div>
+    <div class="toc-item"><span class="toc-num">11</span> Mal voor schuivende zwaluwstaart</div>
+    <div class="toc-item"><span class="toc-num">12</span> Spline-verbindingsmal</div>
+    <div class="toc-item"><span class="toc-num">13</span> Vlindersleutelmal</div>
+    <div class="toc-item"><span class="toc-num">14</span> Mal voor deuvelverbindingen</div>
+    <div class="toc-item"><span class="toc-num">15</span> Mal voor ladegeleiders</div>
+    <div class="toc-item"><span class="toc-num">16</span> Mal voor het frezen van panelen</div>
+    <div class="toc-item"><span class="toc-num">17</span> Mal voor profielen kopiëren</div>
+    <div class="toc-item"><span class="toc-num">18</span> Mal voor kokerbalken</div>
+    <div class="toc-item"><span class="toc-num">19</span> Mal voor schuine poten</div>
+    <div class="toc-item"><span class="toc-num">20</span> Passer voor zittingen</div>
+    <div class="toc-item"><span class="toc-num">21</span> Penmal voor tafelzaag</div>
+    <div class="toc-item"><span class="toc-num">22</span> Steunlager bij het draaien</div>
+    <div class="toc-item"><span class="toc-num">23</span> Mal voor kantenband afkorten</div>
+    <div class="toc-item"><span class="toc-num">24</span> Pocketgatenmal</div>
+    <div class="toc-item"><span class="toc-num">25</span> Mal voor halfhoutse verbinding</div>
+  </div>
+</div>
+
+<!-- PAGES 3-7 -->
+<div class="page jigs-page">
+  <div class="jigs-page-header">
+    <span class="brand">Meester Mallen</span>
+    <span class="pn">pagina 3</span>
+  </div>
+  <p class="section-label">Categorie A — Gevorderde verbindingen (mallen 1–5)</p>
+
+  <div class="jig-card">
+    <div class="jig-header">
+      <span class="jig-num">1</span>
+      <div class="jig-name">Zwaluwstaartmal<span class="en">Dovetail Jig</span></div>
+    </div>
+    <p class="jig-body">Nauwkeurige geleiding voor een frees met een hoek van 14° maakt het mogelijk om pennen en staarten in één opstelling te frezen. Basis van 200 mm van beuken multiplex 18 mm + aluminium geleideprofiel. Geschikt voor laden, kisten en decoratieve hoekverbindingen.</p>
+    <div class="jig-tags">
+      <span class="tag tag-skill">Frees</span>
+      <span class="tag tag-diff-int">Gemiddeld gevorderd</span>
+      <span class="tag tag-time">Bouwtijd: 3–4 uur</span>
+    </div>
+  </div>
+
+  <div class="jig-card blue-accent">
+    <div class="jig-header">
+      <span class="jig-num blue-bg">2</span>
+      <div class="jig-name">Vingerlasmal<span class="en">Box Joint Jig</span></div>
+    </div>
+    <p class="jig-body">Verstelbare sleutel voor rechte vingerverbindingen (box joints) op de tafelzaag of frees. Het systeem met precisiepen zorgt voor gelijkmatige steken van 6 mm, 8 mm of 10 mm. Klassieke oplossing voor kistjes, laden en sierverbindingen.</p>
+    <div class="jig-tags">
+      <span class="tag tag-skill">Zaag / Frees</span>
+      <span class="tag tag-diff-int">Gemiddeld gevorderd</span>
+      <span class="tag tag-time">Bouwtijd: 2–3 uur</span>
+    </div>
+  </div>
+
+  <div class="jig-card">
+    <div class="jig-header">
+      <span class="jig-num">3</span>
+      <div class="jig-name">Pen-en-gatmal<span class="en">Mortise &amp; Tenon Jig</span></div>
+    </div>
+    <p class="jig-body">Mal voor het frezen van gat (mortise) en pen (tenon) met dezelfde instelling. Geleidelatten van eikenhout, verstelbare aanslagen voor penlengte 20–80 mm. Basisverbinding voor meubels, tafels en kaders.</p>
+    <div class="jig-tags">
+      <span class="tag tag-skill">Frees</span>
+      <span class="tag tag-diff-adv">Gevorderd</span>
+      <span class="tag tag-time">Bouwtijd: 4–5 uur</span>
+    </div>
+  </div>
+
+  <div class="jig-card blue-accent">
+    <div class="jig-header">
+      <span class="jig-num blue-bg">4</span>
+      <div class="jig-name">Wigverbindingsmal<span class="en">Wedge Joint Jig</span></div>
+    </div>
+    <p class="jig-body">Geleideblok voor herhaalde wigverbindingen onder een nauwkeurige hoek van 1:8 of 1:6. Gebruikt bij het maken van houten wiggen, messen en decoratieve inlegwerk. Eenvoudige instelling met een hoekaanslag.</p>
+    <div class="jig-tags">
+      <span class="tag tag-skill">Zaag</span>
+      <span class="tag tag-diff-int">Gemiddeld gevorderd</span>
+      <span class="tag tag-time">Bouwtijd: 1–2 uur</span>
+    </div>
+  </div>
+
+  <div class="jig-card">
+    <div class="jig-header">
+      <span class="jig-num">5</span>
+      <div class="jig-name">Mal voor schuivende zwaluwstaart<span class="en">Sliding Dovetail Jig</span></div>
+    </div>
+    <p class="jig-body">Geleidelat voor het frezen van een schuivende zwaluwstaartgroef (sliding dovetail) voor nauwkeurige en stevige aansluiting van planken, tussenschotten en dwarsliggers. Diepte instelbaar 6–25 mm. De verbinding heeft geen lijm nodig voor de montage.</p>
+    <div class="jig-tags">
+      <span class="tag tag-skill">Frees</span>
+      <span class="tag tag-diff-adv">Gevorderd</span>
+      <span class="tag tag-time">Bouwtijd: 2–3 uur</span>
+    </div>
+  </div>
+</div>
+
+<div class="page jigs-page">
+  <div class="jigs-page-header">
+    <span class="brand">Meester Mallen</span>
+    <span class="pn">pagina 4</span>
+  </div>
+  <p class="section-label">Categorie B — Nauwkeurig frezen (mallen 6–10)</p>
+
+  <div class="jig-card blue-accent">
+    <div class="jig-header">
+      <span class="jig-num blue-bg">6</span>
+      <div class="jig-name">Geleidingsrail voor handfrees<span class="en">Router Guide Rail</span></div>
+    </div>
+    <p class="jig-body">Aluminium geleidingsrail van 600 mm met klemmen en een verschuifbare voet. Maakt nauwkeurige rechte groeven, randbewerking en het frezen van voegen mogelijk. Instelnauwkeurigheid ± 0,5 mm over een lengte van 500 mm.</p>
+    <div class="jig-tags">
+      <span class="tag tag-skill">Handfrees</span>
+      <span class="tag tag-diff-int">Gemiddeld gevorderd</span>
+      <span class="tag tag-time">Bouwtijd: 2–3 uur</span>
+    </div>
+  </div>
+
+  <div class="jig-card">
+    <div class="jig-header">
+      <span class="jig-num">7</span>
+      <div class="jig-name">Mal voor het frezen van cirkels<span class="en">Circle Routing Jig</span></div>
+    </div>
+    <p class="jig-body">Draaibaar frame voor het frezen van nauwkeurige cirkels met een diameter van 100–600 mm. Bevestigingspen in het midden, aluminium frame met instelbare armlengte. Ideaal voor uitsparingen, sierkringen en gaten in platen.</p>
+    <div class="jig-tags">
+      <span class="tag tag-skill">Handfrees</span>
+      <span class="tag tag-diff-int">Gemiddeld gevorderd</span>
+      <span class="tag tag-time">Bouwtijd: 2–3 uur</span>
+    </div>
+  </div>
+
+  <div class="jig-card blue-accent">
+    <div class="jig-header">
+      <span class="jig-num blue-bg">8</span>
+      <div class="jig-name">Mal voor het frezen van panelen<span class="en">Panel Raising Jig</span></div>
+    </div>
+    <p class="jig-body">Glijdende steun voor het frezen van geprofileerde randen van panelen op de frezentafel. Instelbare hellingshoek 5°–15° voor verschillende profielfrezen. Voorkomt trillingen en het uitbreken van de vezel.</p>
+    <div class="jig-tags">
+      <span class="tag tag-skill">Frezentafel</span>
+      <span class="tag tag-diff-adv">Gevorderd</span>
+      <span class="tag tag-time">Bouwtijd: 3–4 uur</span>
+    </div>
+  </div>
+
+  <div class="jig-card">
+    <div class="jig-header">
+      <span class="jig-num">9</span>
+      <div class="jig-name">Mal voor het kopiëren van profielen<span class="en">Coping Sled</span></div>
+    </div>
+    <p class="jig-body">Slede voor de frezentafel voor het frezen van geprofileerde uiteinden van dwarsliggers en kaders. Veiligheidsaandrukking voorkomt dat het stuk wordt weggerukt. Geschikt voor het maken van massief houten meubels — deuren, kaders, kastjes.</p>
+    <div class="jig-tags">
+      <span class="tag tag-skill">Frezentafel</span>
+      <span class="tag tag-diff-adv">Gevorderd</span>
+      <span class="tag tag-time">Bouwtijd: 3 uur</span>
+    </div>
+  </div>
+
+  <div class="jig-card blue-accent">
+    <div class="jig-header">
+      <span class="jig-num blue-bg">10</span>
+      <div class="jig-name">Mal voor scharniersparingen<span class="en">Hinge Mortise Jig</span></div>
+    </div>
+    <p class="jig-body">Nauwkeurig sjabloon voor het frezen van de scharniersparing op deur en kozijn. Instelbaar voor scharnieren van 60 mm, 80 mm en 100 mm. Geleidepennen zorgen voor een nauwkeurige overgang tussen deur en kozijn.</p>
+    <div class="jig-tags">
+      <span class="tag tag-skill">Handfrees</span>
+      <span class="tag tag-diff-int">Gemiddeld gevorderd</span>
+      <span class="tag tag-time">Bouwtijd: 2 uur</span>
+    </div>
+  </div>
+</div>
+
+<div class="page jigs-page">
+  <div class="jigs-page-header">
+    <span class="brand">Meester Mallen</span>
+    <span class="pn">pagina 5</span>
+  </div>
+  <p class="section-label">Categorie C — Tafelzaag en sleden (mallen 11–15)</p>
+
+  <div class="jig-card">
+    <div class="jig-header">
+      <span class="jig-num">11</span>
+      <div class="jig-name">Slede voor tafelcirkelzaag<span class="en">Table Saw Crosscut Sled</span></div>
+    </div>
+    <p class="jig-body">Slede van 500×600 mm met dubbele geleidelat voor nauwkeurige haakse zaagsneden op de tafelzaag. Aluminium geleidelatten in de groeven van de tafel, instelbare aanslag voor herhaalde zaagsneden, aandrukhefboom voor stukken tot 60 mm.</p>
+    <div class="jig-tags">
+      <span class="tag tag-skill">Tafelzaag</span>
+      <span class="tag tag-diff-adv">Gevorderd</span>
+      <span class="tag tag-time">Bouwtijd: 5–6 uur</span>
+    </div>
+  </div>
+
+  <div class="jig-card blue-accent">
+    <div class="jig-header">
+      <span class="jig-num blue-bg">12</span>
+      <div class="jig-name">Verstekslede<span class="en">Miter Sled</span></div>
+    </div>
+    <p class="jig-body">Nauwkeurige verstekslede met instelbare aanslagen voor hoeken van 30°, 45° en 60°. MDF-basis van 600 mm, geleidelatten van aluminium, nauwkeurigheid ±0,2°. Ideaal voor lijsten, meubels en decoratieve elementen.</p>
+    <div class="jig-tags">
+      <span class="tag tag-skill">Tafelzaag</span>
+      <span class="tag tag-diff-int">Gemiddeld gevorderd</span>
+      <span class="tag tag-time">Bouwtijd: 4–5 uur</span>
+    </div>
+  </div>
+
+  <div class="jig-card">
+    <div class="jig-header">
+      <span class="jig-num">13</span>
+      <div class="jig-name">Kegelsnijmal<span class="en">Tapering Jig</span></div>
+    </div>
+    <p class="jig-body">Verstelbare mal voor taps toelopende zaagsneden op de tafelzaag — het afschuinen van tafel- en stoelpoten onder verschillende hoeken. Zwenkframe met schaalverdeling, aandrukklemmen en geleidelat voor het herhalen van zaagsneden met een nauwkeurigheid van ±0,5 mm/m.</p>
+    <div class="jig-tags">
+      <span class="tag tag-skill">Tafelzaag</span>
+      <span class="tag tag-diff-int">Gemiddeld gevorderd</span>
+      <span class="tag tag-time">Bouwtijd: 3 uur</span>
+    </div>
+  </div>
+
+  <div class="jig-card blue-accent">
+    <div class="jig-header">
+      <span class="jig-num blue-bg">14</span>
+      <div class="jig-name">Penmal voor tafelzaag<span class="en">Tenon Jig for Table Saw</span></div>
+    </div>
+    <p class="jig-body">Verticaal geleideblok voor het zagen van pennen op de tafelzaag. Instelbare aandrukking, hoogteaanslag en zijgeleider zorgen voor herhaling van pennen met een afwijking tot 0,3 mm. Veiliger alternatief voor het handmatig frezen van pennen.</p>
+    <div class="jig-tags">
+      <span class="tag tag-skill">Tafelzaag</span>
+      <span class="tag tag-diff-adv">Gevorderd</span>
+      <span class="tag tag-time">Bouwtijd: 3–4 uur</span>
+    </div>
+  </div>
+
+  <div class="jig-card">
+    <div class="jig-header">
+      <span class="jig-num">15</span>
+      <div class="jig-name">Messingverbindingsmal (spline)<span class="en">Spline Jig</span></div>
+    </div>
+    <p class="jig-body">Mal voor het frezen van groeven voor een splineverbinding in de hoeken van kaders en kisten. Instelbare hoek 45°–90°, dieptestop voor groeven van 4–10 mm. Een splineverbinding versterkt een hoekverbinding tot wel 3×.</p>
+    <div class="jig-tags">
+      <span class="tag tag-skill">Handfrees / Zaag</span>
+      <span class="tag tag-diff-int">Gemiddeld gevorderd</span>
+      <span class="tag tag-time">Bouwtijd: 2 uur</span>
+    </div>
+  </div>
+</div>
+
+<div class="page jigs-page">
+  <div class="jigs-page-header">
+    <span class="brand">Meester Mallen</span>
+    <span class="pn">pagina 6</span>
+  </div>
+  <p class="section-label">Categorie D — Boren en speciale verbindingen (mallen 16–20)</p>
+
+  <div class="jig-card blue-accent">
+    <div class="jig-header">
+      <span class="jig-num blue-bg">16</span>
+      <div class="jig-name">Mal voor deuvelverbindingen<span class="en">Dowel Jig — Advanced</span></div>
+    </div>
+    <p class="jig-body">Geavanceerde mal voor het boren van deuvelgaten in twee stappen — in beide te verbinden delen zonder te verplaatsen. Nauwkeurigheid van de deuvelpositie ±0,2 mm. Geschikt voor tafels, kasten en planken van massief hout.</p>
+    <div class="jig-tags">
+      <span class="tag tag-skill">Handboormachine</span>
+      <span class="tag tag-diff-int">Gemiddeld gevorderd</span>
+      <span class="tag tag-time">Bouwtijd: 2 uur</span>
+    </div>
+  </div>
+
+  <div class="jig-card">
+    <div class="jig-header">
+      <span class="jig-num">17</span>
+      <div class="jig-name">Vlindersleutelmal<span class="en">Butterfly Key Jig</span></div>
+    </div>
+    <p class="jig-body">Sjabloon voor het frezen van een vlindervormige uitsparing (butterfly key/bowtie) voor het versterken van scheuren in massief hout. MDF-sjabloon in twee maten (50 mm en 80 mm), geleidebus voor de handfrees. Decoratief en functioneel element.</p>
+    <div class="jig-tags">
+      <span class="tag tag-skill">Handfrees</span>
+      <span class="tag tag-diff-adv">Gevorderd</span>
+      <span class="tag tag-time">Bouwtijd: 2–3 uur</span>
+    </div>
+  </div>
+
+  <div class="jig-card blue-accent">
+    <div class="jig-header">
+      <span class="jig-num blue-bg">18</span>
+      <div class="jig-name">Mal voor ladegeleiders<span class="en">Drawer Slide Jig</span></div>
+    </div>
+    <p class="jig-body">Verstelbare mal voor het nauwkeurig plaatsen van metalen geleidersystemen in de kastcorpus. Dieptestop en hoogtegeleiding zorgen voor evenwijdige rails met een afwijking tot 0,5 mm over een lengte van 500 mm.</p>
+    <div class="jig-tags">
+      <span class="tag tag-skill">Handboormachine</span>
+      <span class="tag tag-diff-int">Gemiddeld gevorderd</span>
+      <span class="tag tag-time">Bouwtijd: 2 uur</span>
+    </div>
+  </div>
+
+  <div class="jig-card">
+    <div class="jig-header">
+      <span class="jig-num">19</span>
+      <div class="jig-name">Pocketgatenmal<span class="en">Pocket Hole Jig</span></div>
+    </div>
+    <p class="jig-body">Doe-het-zelf-alternatief voor commerciële pocketgatsystemen — beuken geleideblok met bus voor het boren van een schuin gat onder 15°. Geschikt voor materiaal van 15–38 mm dik. Verbinding sterker dan standaard schroeven in de kop.</p>
+    <div class="jig-tags">
+      <span class="tag tag-skill">Handboormachine</span>
+      <span class="tag tag-diff-int">Gemiddeld gevorderd</span>
+      <span class="tag tag-time">Bouwtijd: 1–2 uur</span>
+    </div>
+  </div>
+
+  <div class="jig-card blue-accent">
+    <div class="jig-header">
+      <span class="jig-num blue-bg">20</span>
+      <div class="jig-name">Mal voor schuine poten van zitmeubels<span class="en">Chair Leg Angle Jig</span></div>
+    </div>
+    <p class="jig-body">Gecombineerde mal voor het boren en frezen van de uitsparing voor de poten van krukken en stoelen onder een dubbele hellingshoek (5°×7° of 7°×10°). Wigvormige onderlegblokken van massief beuken. Ingewikkelde verbinding, anders is een freesmachine nodig.</p>
+    <div class="jig-tags">
+      <span class="tag tag-skill">Handboormachine + Frees</span>
+      <span class="tag tag-diff-adv">Gevorderd</span>
+      <span class="tag tag-time">Bouwtijd: 4–5 uur</span>
+    </div>
+  </div>
+</div>
+
+<div class="page jigs-page">
+  <div class="jigs-page-header">
+    <span class="brand">Meester Mallen</span>
+    <span class="pn">pagina 7</span>
+  </div>
+  <p class="section-label">Categorie E — Speciale technieken (mallen 21–25)</p>
+
+  <div class="jig-card">
+    <div class="jig-header">
+      <span class="jig-num">21</span>
+      <div class="jig-name">Mal voor halfhoutse (bridle) verbinding<span class="en">Bridle Joint Jig</span></div>
+    </div>
+    <p class="jig-body">Geleideblok voor de tafelzaag — freest de groef en pen van de bridle-verbinding in één opstelling. De verbinding wordt gebruikt in kaders en constructies waar haakse houtelementen elkaar kruisen zonder verzwakking van de doorsnede.</p>
+    <div class="jig-tags">
+      <span class="tag tag-skill">Tafelzaag</span>
+      <span class="tag tag-diff-adv">Gevorderd</span>
+      <span class="tag tag-time">Bouwtijd: 3 uur</span>
+    </div>
+  </div>
+
+  <div class="jig-card blue-accent">
+    <div class="jig-header">
+      <span class="jig-num blue-bg">22</span>
+      <div class="jig-name">Mal voor kokerbalken<span class="en">Box Beam Jig</span></div>
+    </div>
+    <p class="jig-body">Klem- en geleidesysteem voor het lijmen van holle kokerbalken van dunne platen. Geleidelatten voorkomen vervorming tijdens het uitharden van de lijm, zijdelingse bogen zorgen voor een haakse doorsnede. Balken tot 50×80 mm.</p>
+    <div class="jig-tags">
+      <span class="tag tag-skill">Klemmen + Lijm</span>
+      <span class="tag tag-diff-adv">Gevorderd</span>
+      <span class="tag tag-time">Bouwtijd: 3–4 uur</span>
+    </div>
+  </div>
+
+  <div class="jig-card">
+    <div class="jig-header">
+      <span class="jig-num">23</span>
+      <div class="jig-name">Steunlager bij het draaien<span class="en">Spindle Turning Steady Rest</span></div>
+    </div>
+    <p class="jig-body">Houten vaste steun voor het draaien van lange en dunne spillen op de draaibank. Drie instelbare rollen van POM ondersteunen het werkstuk met een diameter van 10–60 mm. Voorkomt doorbuigen en trillen tijdens de bewerking.</p>
+    <div class="jig-tags">
+      <span class="tag tag-skill">Draaibank</span>
+      <span class="tag tag-diff-adv">Gevorderd</span>
+      <span class="tag tag-time">Bouwtijd: 3–4 uur</span>
+    </div>
+  </div>
+
+  <div class="jig-card blue-accent">
+    <div class="jig-header">
+      <span class="jig-num blue-bg">24</span>
+      <div class="jig-name">Mal voor het afkorten van ABS-kantenband<span class="en">Edge Banding Trimmer Jig</span></div>
+    </div>
+    <p class="jig-body">Geleideblok voor het nauwkeurig afsnijden van overstekende ABS- of fineerkantenband aan beide zijden in één doorgang. Instelbare snijdiepte, aandrukking tegen de plaatrand, verwisselbaar mes. Schone afwerking zonder krassen op het oppervlak.</p>
+    <div class="jig-tags">
+      <span class="tag tag-skill">Handmes / Frees</span>
+      <span class="tag tag-diff-int">Gemiddeld gevorderd</span>
+      <span class="tag tag-time">Bouwtijd: 2 uur</span>
+    </div>
+  </div>
+
+  <div class="jig-card">
+    <div class="jig-header">
+      <span class="jig-num">25</span>
+      <div class="jig-name">Passer voor het uitfrezen van zittingen<span class="en">Chair Seat Compass Jig</span></div>
+    </div>
+    <p class="jig-body">Verstelbare passer voor het frezen van de holle vorm van de zitting van een kruk of bank. Draaibare arm 200–400 mm, dieptestop voor verschillende freesdiameters. Resultaat is een ergonomisch uitgehold zitvlak zonder CNC-machine.</p>
+    <div class="jig-tags">
+      <span class="tag tag-skill">Handfrees</span>
+      <span class="tag tag-diff-adv">Gevorderd</span>
+      <span class="tag tag-time">Bouwtijd: 3 uur</span>
+    </div>
+  </div>
+</div>
+
+<!-- PAGE 8: SPECS + MATERIALS -->
+<div class="page specs-page">
+  <div class="page-header">
+    <span class="brand">Meester Mallen</span>
+    <span class="doc-title">Gevorderde mallen — Specificaties</span>
+  </div>
+  <h2 class="specs-h1">Parameters en <span>materialen</span></h2>
+  <p class="specs-lead">Overzicht van de belangrijkste specificaties voor het bouwen van gevorderde mallen. De waarden gelden voor een standaardconfiguratie — pas de exacte maten aan je gereedschap aan.</p>
+
+  <div class="specs-grid">
+    <div class="spec-block">
+      <h3>Nauwkeurigheid van de mallen</h3>
+      <ul>
+        <li>Zwaluwstaartverbinding <span>± 0,2 mm</span></li>
+        <li>Vingerverbinding <span>± 0,2 mm</span></li>
+        <li>Pen-en-gatverbinding <span>± 0,3 mm</span></li>
+        <li>Slede (crosscut) <span>± 0,1°</span></li>
+        <li>Verstekslede <span>± 0,2°</span></li>
+        <li>Deuvelverbinding <span>± 0,2 mm</span></li>
+      </ul>
+    </div>
+    <div class="spec-block">
+      <h3>Aanbevolen gereedschap</h3>
+      <ul>
+        <li>Handfrees (min.) <span>1 200 W</span></li>
+        <li>Zaagblad (min.) <span>Ø 250 mm</span></li>
+        <li>Boormachine <span>650 W / 13 mm</span></li>
+        <li>Bandschuurmachine <span>75 × 533 mm</span></li>
+        <li>Stalen voelermaten <span>Set 0,02 mm</span></li>
+        <li>Combinatiewinkelhaak <span>300 mm</span></li>
+      </ul>
+    </div>
+    <div class="spec-block">
+      <h3>Bouwtijden (schatting)</h3>
+      <ul>
+        <li>Eenvoudige mallen <span>1–2 uur</span></li>
+        <li>Middelmatig complex <span>2–4 uur</span></li>
+        <li>Complexe mallen <span>4–6 uur</span></li>
+        <li>Kalibratie + afstelling <span>+30–60 min.</span></li>
+        <li>Hele serie (25) <span>ca. 70 uur</span></li>
+      </ul>
+    </div>
+    <div class="spec-block">
+      <h3>Levensduur (cycli)</h3>
+      <ul>
+        <li>Beuken geleideblokken <span>1 000–5 000</span></li>
+        <li>MDF-sjablonen <span>200–500</span></li>
+        <li>Alu. geleidelatten <span>10 000+</span></li>
+        <li>POM-bussen <span>5 000+</span></li>
+        <li>Houten aanslagen <span>500–2 000</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <p class="materials-title">Basismaterialen voor het maken van mallen</p>
+  <div class="materials-grid">
+    <div class="mat-item"><strong>Massief beuken</strong>18–24 mm — geleideblokken, aanslagen</div>
+    <div class="mat-item"><strong>Multiplex 18 mm</strong>Basisplaten, sleden, onderlegger</div>
+    <div class="mat-item"><strong>MDF 12 mm</strong>Sjablonen, hulponderdelen</div>
+    <div class="mat-item"><strong>Aluminium T-slot</strong>Geleidelatten voor tafelgroeven</div>
+    <div class="mat-item"><strong>Schroeven M6</strong>T-moeren, inbusschroeven</div>
+    <div class="mat-item"><strong>POM (Delrin)</strong>Boorbussen, glijdende onderdelen</div>
+  </div>
+</div>
+
+<!-- PAGE 9: TIPS + SAFETY -->
+<div class="page tips-page">
+  <div class="page-header">
+    <span class="brand">Meester Mallen</span>
+    <span class="doc-title">Gevorderde mallen — Tips en veiligheid</span>
+  </div>
+  <h2 class="tips-h1">Tips voor <span>gevorderd werk</span></h2>
+  <p class="tips-lead">Mallen zijn zo nauwkeurig als ze zijn gemaakt. Besteed tijd aan kalibratie — de investering in nauwkeurigheid aan het begin bespaart uren aan reparaties.</p>
+
+  <div class="tips-cols">
+    <div class="tip-block">
+      <h3>Kalibratie en afstelling</h3>
+      <ul>
+        <li>Controleer elke nieuwe mal met een voelermaat of winkelhaak</li>
+        <li>Geleidelatten in de tafelgroeven moeten soepel lopen, zonder speling</li>
+        <li>Verbindingstest: speling tot 0,2 mm = OK, meer = stel de aanslag bij</li>
+        <li>Sleden voor de zaag: controleer na elke verplaatsing</li>
+        <li>Houten geleideblokken lakken — opname van vocht verandert de maat</li>
+      </ul>
+    </div>
+    <div class="tip-block">
+      <h3>Materiaalvoorbereiding</h3>
+      <ul>
+        <li>Laat hout 48 uur in de werkplaats acclimatiseren vóór het maken</li>
+        <li>Geleideblokken altijd van massief beuken of esdoorn — hardhout</li>
+        <li>MDF-sjablonen aan beide zijden lakken voor stabiliteit</li>
+        <li>Aluminium latten: vermijd geanodiseerde — ze glijden slechter</li>
+        <li>Schroefverbindingen vastdraaien met een momentsleutel — 4–6 Nm</li>
+      </ul>
+    </div>
+    <div class="tip-block">
+      <h3>Efficiënte werkwijze</h3>
+      <ul>
+        <li>Maak testonderdelen van hetzelfde hout als het project</li>
+        <li>Controleer elke verbinding op 3 teststukken vóór de serie</li>
+        <li>Label mallen met een omschrijving + datum van vervaardiging</li>
+        <li>Bewaar kalibratiegegevens — kom er later op terug</li>
+        <li>Combineer mallen: zaag pennen met de zaag, frees gaten met de frees</li>
+      </ul>
+    </div>
+    <div class="tip-block">
+      <h3>Onderhoud van mallen</h3>
+      <ul>
+        <li>Blaas de groeven na het werk schoon van zaagsel</li>
+        <li>Houten geleideblokken af en toe opnieuw schuren op P180</li>
+        <li>Aluminium latten reinigen met aceton — verwijdert hars</li>
+        <li>Schroeven en moeren twee keer per jaar insmeren met was</li>
+        <li>Een defecte mal direct repareren — een onnauwkeurige mal verpest het werk</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="warning-box">
+    <h3>⚠ Veiligheid bij het werken met gevorderde mallen</h3>
+    <p>Complexe mallen (sleden, geleideblokken voor de tafelzaag) altijd testen zonder ingeschakelde machine. Controleer de vrije beweging, aanslagen en aandruksystemen. Werk nooit aan een machine zonder aandrukhefboom of beschermkap. Zwaluwstaartmallen vereisen scherp geslepen frezen — een bot frees veroorzaakt het uitscheuren van vezels en gevaarlijke trillingen.</p>
+  </div>
+</div>
+
+<!-- PAGE 10: CLOSING -->
+<div class="page closing-page">
+  <div class="closing-border"></div>
+  <div class="closing-icon">🏆</div>
+  <h2 class="closing-h1">De meester werkt <span>slim</span></h2>
+  <p class="closing-p">Elk van deze 25 mallen is ontworpen om je tijd te besparen en je nauwkeurigheid te vergroten. Je hoeft ze niet allemaal tegelijk te maken — begin met degene die je nodig hebt voor je huidige project.</p>
+  <div class="closing-steps">
+    <div class="closing-step">
+      <span class="step-num">1</span>
+      <p>Kies de mal die je nog mist voor je huidige project</p>
+    </div>
+    <div class="closing-step">
+      <span class="step-num">2</span>
+      <p>Maak een teststuk en kalibreer vóór de serieproductie</p>
+    </div>
+    <div class="closing-step">
+      <span class="step-num">3</span>
+      <p>Documenteer de instellingen — je komt er bij het volgende project op terug</p>
+    </div>
+  </div>
+  <p class="closing-footer">Meester Mallen · Gevorderde serie</p>
+</div>
+
+</body>
+</html>
